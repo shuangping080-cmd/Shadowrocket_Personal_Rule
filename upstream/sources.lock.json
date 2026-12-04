@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "sources": {
+    "Apple-Domains": {
+      "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+      "count": 1559,
+      "sha256": "f1074adb086fd44a95db76e9dcc96fc1133f0ec4c29b15d6f2346686deb25d00",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Shadowrocket/Apple/Apple_Domain.list",
+      "verified_date": "2026-12-03"
+    },
+    "Apple-Push": {
+      "commit": "099ff98126040059a8ea830248a76751eeaafe0c",
+      "count": 4,
+      "sha256": "078500e904a024b4efe3fb5c0637bf4271514ed5b91100feed98588e6564eae8",
+      "url": "https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/099ff98126040059a8ea830248a76751eeaafe0c/ApplePush.list",
+      "verified_date": "2026-12-03"
+    },
+    "Apple-Rules": {
+      "commit": "099ff98126040059a8ea830248a76751eeaafe0c",
+      "count": 50,
+      "sha256": "67c5791523018f216d955ab3453816011c2ff0f0430632033a459b8ef6fccff9",
+      "url": "https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/099ff98126040059a8ea830248a76751eeaafe0c/Apple.list",
+      "verified_date": "2026-12-03"
+    },
+    "China": {
+      "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+      "count": 3689,
+      "sha256": "d35eec789ae09a6d2b6dd48ed2c52d6d811f433b1e73a92b2f9246b778fa7923",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Shadowrocket/China/China_Domain.list",
+      "verified_date": "2026-12-03"
+    },
+    "Telegram-IP": {
+      "cidrs": [
+        "91.108.4.0/22",
+        "91.108.8.0/22",
+        "91.108.12.0/22",
+        "91.108.16.0/22",
+        "91.108.56.0/22",
+        "149.154.160.0/20",
+        "2001:67c:4e8::/48",
+        "2001:b28:f23d::/48",
+        "2001:b28:f23f::/48"
+      ],
+      "count": 9,
+      "sha256": "be6492cb34d4779d80b96f511af01e9ddb5860caff4167db18e165c1829d8366",
+      "url": "https://core.telegram.org/resources/cidr.txt",
+      "verified_date": "2026-12-03"
+    }
+  }
+}

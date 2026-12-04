@@ -1,0 +1,189 @@
+[
+  {
+    "domain": "api.neixin.cn",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "lx0.meituan.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "api.deepseek.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "www.icbc.com.cn",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "www.abchina.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "wx.qq.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "api.bilibili.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "m.taobao.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "www.baidu.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "dl.steam.clngaa.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "localhost.weixin.qq.com",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "cn-only.example.cn",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "www.hsbc.com.hk",
+    "expected": "Finance-HK"
+  },
+  {
+    "domain": "bankappgw.za.group",
+    "expected": "Finance-HK"
+  },
+  {
+    "domain": "api.binance.com",
+    "expected": "Finance-Global"
+  },
+  {
+    "domain": "wise.com",
+    "expected": "Finance-Global"
+  },
+  {
+    "domain": "web.whatsapp.com",
+    "expected": "Social-HK"
+  },
+  {
+    "domain": "telegram.org",
+    "expected": "Social-HK"
+  },
+  {
+    "domain": "discord.com",
+    "expected": "Social-HK"
+  },
+  {
+    "domain": "chatgpt.com",
+    "expected": "AI-US"
+  },
+  {
+    "domain": "claude.ai",
+    "expected": "AI-US"
+  },
+  {
+    "domain": "gemini.google.com",
+    "expected": "AI-US"
+  },
+  {
+    "domain": "generativelanguage.googleapis.com",
+    "expected": "AI-US"
+  },
+  {
+    "domain": "grok.x.com",
+    "expected": "AI-US"
+  },
+  {
+    "domain": "api.spotify.com",
+    "expected": "Spotify-V1"
+  },
+  {
+    "domain": "audio4-ak-spotify-com.akamaized.net",
+    "expected": "Spotify-V1"
+  },
+  {
+    "domain": "guzzoni.apple.com",
+    "expected": "Apple-Special"
+  },
+  {
+    "domain": "mask-api.icloud.com",
+    "expected": "Apple-Special"
+  },
+  {
+    "domain": "api.push.apple.com",
+    "expected": "🍎 苹果推送"
+  },
+  {
+    "domain": "www.apple.com",
+    "expected": "🍏 苹果服务"
+  },
+  {
+    "domain": "x.com",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "domain": "www.youtube.com",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "domain": "github.com",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "domain": "unrelated.akamaized.net",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "domain": "foo.googleapis.com",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "domain": "example.invalid",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "ip": "192.168.10.2",
+    "expected": "DIRECT"
+  },
+  {
+    "ip": "149.154.160.4",
+    "expected": "Social-HK"
+  },
+  {
+    "ip": "91.108.4.1",
+    "expected": "Social-HK"
+  },
+  {
+    "ip": "91.108.60.1",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "ip": "5.28.192.10",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "ip": "109.239.140.10",
+    "expected": "🚀 节点选择"
+  },
+  {
+    "ip": "2001:b28:f23d::1",
+    "expected": "Social-HK"
+  },
+  {
+    "ip": "203.0.113.5",
+    "country": "CN",
+    "expected": "DIRECT"
+  },
+  {
+    "domain": "www.00cdn.com",
+    "expected": "DIRECT",
+    "requires_upstream": true
+  },
+  {
+    "domain": "api.push.apple.com",
+    "expected": "🍎 苹果推送",
+    "requires_upstream": true
+  }
+]
