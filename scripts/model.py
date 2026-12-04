@@ -5,6 +5,9 @@ from pathlib import Path
 import ipaddress
 import json
 import re
+import warnings
+from functools import lru_cache
+from predicates import (Predicate, split_top, parse_predicate, render, implies, may_overlap, evaluate, leaves)
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,7 +18,7 @@ SPECIAL = {"DIRECT", "PROXY", "REJECT", "REJECT-DROP"}
 PLAN = [
     "LAN", "China-Override", "Overseas-Override", "China", "Apple",
     "Finance-HK", "Finance-Global", "AI-US", "Social-HK", "@Telegram-IP",
-    "Spotify", "@China", "Global", "Fallback", "@Apple-Push",
+    "Spotify", "Privacy-Exception", "Privacy-WebRTC", "@China", "Global", "Fallback", "@Apple-Push",
     "@Apple-Rules", "@Apple-Domains", "Final",
 ]
 # Preserve original relative order including GEOIP before legacy Apple supplements.
@@ -94,9 +97,13 @@ def validate_lock(lock, manifest):
     return lock
 
 def regexes():
-    pattern = {k: "(?i)(?:" + "|".join(tokens) + ")"
+    pattern = {k: "(?:" + "|".join(tokens) + ")"
                for k, tokens in read_json(ROOT / "config/regions.json").items()}
-    pattern["OTHER"] = "(?i)^(?!.*(?:" + "|".join(p[4:] for p in pattern.values()) + r")).*$"
+    # Reject multi-region labels from every region; never silently choose an exit.
+    result = {k: "(?i)^(?!.*(?:" + "|".join(v for key,v in pattern.items() if key != k)
+              + ")).*" + v for k,v in pattern.items()}
+    result["OTHER"] = "(?i)^(?!.*(?:" + "|".join(pattern.values()) + r")).*$"
+    pattern = result
     for item in pattern.values():
         re.compile(item)
         require("," not in item, "group regex cannot contain an unescaped config delimiter")
@@ -120,28 +127,24 @@ class Rule:
     options: tuple = ()
 
 def rule(line):
-    vals = line.split(",")
+    vals = split_top(line)
     k = vals[0]
     if k == "FINAL":
         require(len(vals) == 2 and bool(vals[1]), f"invalid FINAL: {line}")
         return Rule(k, "", vals[1])
-    require(len(vals) >= 3 and all(vals), f"invalid rule fields: {line}")
+    require(len(vals) >= 3, f"invalid rule fields: {line}")
     _, value, target, *options = vals
-    require(k in {"DOMAIN","DOMAIN-SUFFIX","DOMAIN-KEYWORD","IP-CIDR","IP-CIDR6","GEOIP","DOMAIN-SET","RULE-SET"},
-            f"unsupported top-level rule: {line}")
-    require(not options or (options == ["no-resolve"] and k in {"IP-CIDR","IP-CIDR6"}),
+    require(not options or (options == ["no-resolve"] and k in {"IP-CIDR", "IP-CIDR6"}),
             f"unsupported options: {line}")
-    if k in {"DOMAIN","DOMAIN-SUFFIX"}:
-        require(hostname(value) == value, f"noncanonical domain: {line}")
-    elif k in {"IP-CIDR","IP-CIDR6"}:
-        n = ipaddress.ip_network(value, strict=True)
-        require(n.version == (6 if k == "IP-CIDR6" else 4), f"wrong CIDR family: {line}")
-    elif k == "GEOIP":
-        require(re.fullmatch(r"[A-Z]{2}", value), f"invalid GEOIP: {line}")
-    elif k in {"RULE-SET","DOMAIN-SET"}:
-        require(re.fullmatch(r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/[a-f0-9]{40}/[A-Za-z0-9./_-]+",value),
-                f"mutable or unsupported external rule: {line}")
-    return Rule(k, value, target, tuple(options))
+    pred = parse_predicate(k, value, hostname)
+    # Canonical form also makes duplicate checks independent of whitespace.
+    return Rule(k, render(pred).split(",", 1)[1], target, tuple(options))
+
+
+@lru_cache(maxsize=8192)
+def predicate(item):
+    return parse_predicate(item.kind, item.value, hostname)
+
 
 def routing_rows(lock):
     for key in PLAN:
@@ -200,19 +203,15 @@ def matches_domain(value, suffix):
     return value == suffix or value.endswith("." + suffix)
 
 def covers(earlier, later):
-    if earlier.kind == "DOMAIN":
-        return later.kind == "DOMAIN" and earlier.value == later.value
-    if earlier.kind == "DOMAIN-SUFFIX":
-        return later.kind in {"DOMAIN","DOMAIN-SUFFIX"} and matches_domain(later.value, earlier.value)
-    if earlier.kind == "DOMAIN-KEYWORD":
-        return later.kind in {"DOMAIN","DOMAIN-SUFFIX","DOMAIN-KEYWORD"} and earlier.value in later.value
-    if earlier.kind == later.kind and earlier.kind in {"IP-CIDR","IP-CIDR6"}:
-        return ipaddress.ip_network(later.value).subnet_of(ipaddress.ip_network(earlier.value))
-    return False
+    if earlier.kind == "FINAL": return True
+    if later.kind == "FINAL": return False
+    return implies(predicate(earlier), predicate(later))
+
 
 def validate_rules(rows, allowed, manifest):
     seen = {}
     previous = []
+    uncertain = []
     for file, rs in rows:
         for line in rs:
             obj = rule(line)
@@ -230,11 +229,19 @@ def validate_rules(rows, allowed, manifest):
             for prior, where in previous:
                 if prior.target != obj.target and covers(prior, obj):
                     raise ValueError(f"{file}: {line} is shadowed by {where}: {prior.kind},{prior.value},{prior.target}")
+                if prior.target != obj.target and "AND" in {prior.kind, obj.kind} and prior.kind != "FINAL" and obj.kind != "FINAL":
+                    if may_overlap(predicate(prior), predicate(obj)) and not covers(prior, obj):
+                        uncertain.append(f"{where} -> {file}")
                 if prior.kind == obj.kind and obj.kind in {"IP-CIDR", "IP-CIDR6"}:
                     a, b = ipaddress.ip_network(prior.value), ipaddress.ip_network(obj.value)
                     require(not a.overlaps(b), f"{file}: IP overlap {prior.value} vs {obj.value}")
             previous.append((obj, file))
     require(sum(r.kind == "FINAL" for r,_ in previous) == 1 and previous[-1][0].kind == "FINAL", "one last FINAL is required")
+    if uncertain:
+        warnings.warn(f"{len(uncertain)} partial/unproven logical overlaps; first-match order matters. "
+                      "DNS/GeoIP/remote membership and runtime cannot be fully proved statically. "
+                      + "; ".join(sorted(set(uncertain))[:6]) + "; see docs/privacy.md",
+                      RuntimeWarning, stacklevel=2)
     return [r for r,_ in previous]
 
 def compile_config(lock=None, update_url=None):
@@ -257,33 +264,32 @@ def compile_config(lock=None, update_url=None):
     rows = list(routing_rows(lock))
     rules = validate_rules(rows, set(group_names) | SPECIAL, manifest)
     head = [f"# Shadowrocket-Personal-Rules v{version}", "# Generated; edit config/, rules/ and upstream/.",
+            "# Candidate: device privacy/routing acceptance is pending; see docs/verification-v1.2.0.md.",
             "", "[General]", *general, "", "[Proxy]", "", "[Proxy Group]", *group, "", "[Rule]"]
     for name, values in rows:
         if values: head.extend(["# " + name, *values, ""])
     head.extend(["[Host]", *host, ""])
     return "\n".join(head), rules
 
-def match(rules, *, domain=None, ip=None, country=None, remote=None, user_agent=None):
+def match(rules, *, domain=None, ip=None, country=None, remote=None, user_agent=None,
+          protocol=None, dst_port=None):
     domain = hostname(domain) if domain else None
     address = ipaddress.ip_address(ip) if ip else None
-    remote = remote or {}
+    require(protocol is None or protocol in {"UDP", "TCP"}, "query protocol must be UDP/TCP")
+    require(dst_port is None or (type(dst_port) is int and 1 <= dst_port <= 65535), "invalid query port")
     for item in rules:
-        k,v = item.kind,item.value
-        if (k=="FINAL" or (domain and ((k=="DOMAIN" and domain==v) or
-            (k=="DOMAIN-SUFFIX" and matches_domain(domain,v)) or
-            (k=="DOMAIN-KEYWORD" and v in domain))) or
-            (address and k in {"IP-CIDR","IP-CIDR6"} and address in ipaddress.ip_network(v)) or
-            (k=="GEOIP" and v==country) or (k in {"RULE-SET","DOMAIN-SET"} and v in remote and
-            remote[v].matches(domain,address,user_agent))):
+        if item.kind == "FINAL" or evaluate(predicate(item), domain, address, country,
+                                              protocol, dst_port, remote or {}, user_agent):
             return item.target
     raise ValueError("no FINAL match")
+
 
 def run_cases(rules, remote=None):
     cases = read_json(ROOT / "tests/routing_cases.json")
     count = 0
     for entry in cases:
         if entry.get("requires_upstream") and remote is None: continue
-        query = {k:v for k,v in entry.items() if k in {"domain","ip","country","user_agent"}}
+        query = {k:v for k,v in entry.items() if k in {"domain","ip","country","user_agent","protocol","dst_port"}}
         got = match(rules, remote=remote, **query)
         require(got == entry["expected"], f"{query}: expected {entry['expected']}, got {got}")
         count += 1

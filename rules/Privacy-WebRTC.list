@@ -1,0 +1,5 @@
+# Common STUN/TURN UDP ports only; not a complete WebRTC detector.
+# REJECT is default; choose the main policy for compatibility, DIRECT only knowingly.
+AND,((PROTOCOL,UDP),(DST-PORT,3478)),WebRTC-Privacy
+AND,((PROTOCOL,UDP),(DST-PORT,5349)),WebRTC-Privacy
+AND,((PROTOCOL,UDP),(DST-PORT,19302-19309)),WebRTC-Privacy

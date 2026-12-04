@@ -14,7 +14,8 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 from model import (COMMIT, LOCK, MANIFEST, OUTPUT, REMOTE, ROOT, compile_config, hostname,
-                   match, matches_domain, read_json, require, rule, run_cases, source_url, telegram_networks)
+                   match, matches_domain, read_json, require, rule, run_cases, source_url, telegram_networks, predicate)
+from predicates import leaves
 
 @dataclass
 class Parsed:
@@ -145,9 +146,11 @@ def cases_and_guards(lock,defs,cache=None):
     exclusions=read_json(MANIFEST).get("allowed_remote_shadows",{})
     probes=set()
     for item in rules:
-        if item.kind in {"DOMAIN","DOMAIN-SUFFIX"}:
-            probes.add(item.value)
-            if item.kind=="DOMAIN-SUFFIX" and "." in item.value: probes.add("sr-test."+item.value)
+        if item.kind == "FINAL": continue
+        for leaf in leaves(predicate(item)):
+            if leaf.kind in {"DOMAIN","DOMAIN-SUFFIX"}:
+                probes.add(leaf.value)
+                if leaf.kind=="DOMAIN-SUFFIX" and "." in leaf.value: probes.add("sr-test."+leaf.value)
     for domain in sorted(probes):
         bare=match(rules,domain=domain)
         online=match(rules,domain=domain,remote=remote)
@@ -188,6 +191,9 @@ def update(args):
     old=read_json(LOCK) if LOCK.exists() else {"schema":1,"sources":{}}
     names=[k for k,d in definitions.items() if d["mode"]=="automatic" or
            (d["mode"]=="manual" and (args.bootstrap or k in args.manual))]
+    if args.only:
+        require(not args.bootstrap and not args.manual, "--only cannot combine with bootstrap/manual")
+        names = [k for k in names if k in args.only]
     fresh=fetch_candidates(names,definitions)
     new=json.loads(json.dumps(old))
     details=[]
@@ -243,7 +249,10 @@ def main():
     p.add_argument("--bootstrap",action="store_true",help="initialize missing lock")
     p.add_argument("--manual",action="append",default=[],choices=["Apple-Push","Apple-Rules","Apple-Domains"])
     p.add_argument("--report-only",action="store_true",help="report unadopted social/Spotify domain candidates")
+    p.add_argument("--only",action="append",choices=["China","Telegram-IP"],
+                   help="review only a selected automatic source; default remains all automatic sources")
     a=p.parse_args()
+    require(not (a.only and a.report_only), "--only cannot combine with --report-only")
     if a.bootstrap: require(not LOCK.exists(),"bootstrap cannot replace an existing lock")
     if a.report_only: report_candidates(read_json(MANIFEST)["sources"])
     else: update(a)

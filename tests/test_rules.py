@@ -27,7 +27,8 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(items["HK-Stable"],["REJECT"])
         self.assertEqual(items["SG-Stable"],["REJECT"])
         self.assertIn("🇺🇸 美国节点",items["Apple-Special"])
-        self.assertEqual(items["AI-US"],["🇺🇸 美国节点"])
+        # v1.2 explicitly adds the optional stable US group; automatic stays first.
+        self.assertEqual(items["AI-US"],["🇺🇸 美国节点","US-Stable"])
         rx=regexes()
         for key,label in {"HK":"香港 02","TW":"台灣 01","JP":"JP02","US":"USA 03","SG":"SG 01","KR":"韩国 Seoul"}.items():
             self.assertRegex(label,rx[key])
