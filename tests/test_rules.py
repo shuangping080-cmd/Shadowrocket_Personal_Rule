@@ -30,10 +30,15 @@ class RoutingTests(unittest.TestCase):
         # v1.2 explicitly adds the optional stable US group; automatic stays first.
         self.assertEqual(items["AI-US"],["🇺🇸 美国节点","US-Stable"])
         rx=regexes()
-        for key,label in {"HK":"香港 02","TW":"台灣 01","JP":"JP02","US":"USA 03","SG":"SG 01","KR":"韩国 Seoul"}.items():
+        for key,label in {"HK":"香港 02","TW":"台灣 01","JP":"JP02","US":"USA 03","SG":"SG 01","KR":"韩国 Seoul","DE":"DE Frankfurt 01","UK":"UK London 01","NL":"NL Amsterdam 01"}.items():
             self.assertRegex(label,rx[key])
             self.assertNotRegex(label,rx["OTHER"])
-        self.assertRegex("DE Frankfurt 01",rx["OTHER"])
+        for label,key in (("DE Frankfurt 01","DE"),("UK London 01","UK"),("NL Amsterdam 01","NL")):
+            self.assertNotRegex(label,rx["OTHER"])
+            self.assertRegex(label,rx[key])
+        self.assertNotRegex("DEVELOPER",rx["DE"])
+        self.assertNotRegex("UKRAINE",rx["UK"])
+        self.assertNotRegex("FINLAND",rx["NL"])
         self.assertNotRegex("BUSAN",rx["US"])
 
     def test_stable_update_url(self):
