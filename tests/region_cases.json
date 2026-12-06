@@ -1,0 +1,56 @@
+{
+  "HK": [
+    "香港 02",
+    "HK01",
+    "Hong Kong 03"
+  ],
+  "TW": [
+    "台灣 01",
+    "Taipei 02",
+    "TWN03"
+  ],
+  "JP": [
+    "JP02",
+    "Tokyo 01",
+    "日本 大阪"
+  ],
+  "US": [
+    "USA 03",
+    "us01",
+    "🇺🇸 02"
+  ],
+  "SG": [
+    "SG 01",
+    "Singapore 02"
+  ],
+  "KR": [
+    "韩国 Seoul",
+    "BUSAN",
+    "KOR02"
+  ],
+  "DE": [
+    "DE Frankfurt 01",
+    "Deutschland 02"
+  ],
+  "UK": [
+    "UK London 01",
+    "GBR02"
+  ],
+  "NL": [
+    "NL Amsterdam 01",
+    "Netherlands 02"
+  ],
+  "OTHER": [
+    "DEVELOPER",
+    "UKRAINE",
+    "FINLAND",
+    "USUAL",
+    "CA Toronto"
+  ],
+  "AMBIGUOUS": [
+    "US-JP Relay",
+    "香港 美国 01",
+    "🇭🇰 SG 01",
+    "DE NL 01"
+  ]
+}
