@@ -145,7 +145,7 @@
     "Glasgow",
     "Edinburgh",
     "Belfast",
-    "(?<![A-Za-z])(?:GBR|GB|UK)(?![A-Za-z])"
+    "(?<![A-Za-z])(?:GBR|UK)(?![A-Za-z])|(?<![A-Za-z0-9])(?<![0-9][ _])GB(?![A-Za-z])"
   ],
   "NL": [
     "🇳🇱",
