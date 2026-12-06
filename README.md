@@ -7,7 +7,7 @@
 
 > v1.2.0 目前是开发候选配置，尚未完成 iPhone / Windows 实机验收，也未合并 main、创建正式 Tag 或发布稳定订阅。静态构建和自动化测试通过，不代表真实设备上的业务、DNS、IPv6、WebRTC 或节点出口已经验证通过。
 
-## 1. 分流设计目标
+## 2. 分流设计目标
 
 这份规则不是简单地把国内流量设为 DIRECT、国外流量设为 PROXY，而是按业务属性和实际使用场景分配出口。核心目标如下：
 
@@ -21,7 +21,7 @@
 
 设计原则是：**先保证业务归属清楚，再决定出口地区；能精确匹配就不扩大规则范围；不确定的流量交给主策略或明确的隐私策略，而不是随意加入大范围直连。**
 
-## 2. 流量分流总览
+## 3. 流量分流总览
 
 | 业务类别 | 代表服务 | 默认策略 | 设计目的 |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@
 
 以上是策略意图和配置默认值，不代表所有 App 的每一个连接都只使用表中列出的域名或端口。应用可能使用第三方 CDN、动态 IP、纯 IP 媒体连接或其他协议；遇到异常时应以 Shadowrocket 连接日志中的实际目标和命中规则为准。
 
-## 3. 各类业务的具体策略
+## 4. 各类业务的具体策略
 
 ### 3.1 国内服务：DIRECT 优先
 
@@ -156,7 +156,7 @@ Apple 不是一个统一的代理目标，配置将它拆分为三个层次：
 
 此外，配置还加载固定版本的 Apple 规则补充集。Apple 的系统解析、Host 映射和 skip-proxy 也会影响实际链路，因此不能仅凭 Apple 域名命中某个策略就断言所有 Apple 系统流量都经过同一代理出口。
 
-## 4. 隐私与 WebRTC 控制
+## 5. 隐私与 WebRTC 控制
 
 v1.2.0 增加了 Privacy-Exception、Privacy-WebRTC 和 WebRTC-Privacy 三部分，用于控制部分常见 STUN/TURN UDP 端口。
 
@@ -191,7 +191,7 @@ WebRTC-Privacy 提供三个选择：
 
 配置没有全局封禁 UDP，也没有伪造 STUN 响应。国内 STUN 兼容例外可能直接暴露国内公网 IP；GeoIP 误判也会改变规则结果。因此不要把检测网站显示的单一指标或本地静态测试通过，解释成“没有任何 IP 泄露”。
 
-## 5. DNS、IPv6 与系统网络设置
+## 6. DNS、IPv6 与系统网络设置
 
 General.conf 保留了原有 DNS/TUN 基础设置，v1.2.0 的候选行为变化集中在传统 DNS 53 端口接管范围。
 
@@ -210,7 +210,7 @@ Host.conf 保留 localhost、反向解析、.local 以及部分 Apple 域名的�
 
 详细边界、回滚值和验证方法见 [隐私与分流边界说明](docs/privacy.md)。
 
-## 6. 策略组说明
+## 7. 策略组说明
 
 配置共定义 20 个策略组。
 
@@ -241,7 +241,7 @@ Host.conf 保留 localhost、反向解析、.local 以及部分 Apple 域名的�
 
 稳定组使用地区正则筛选节点，默认保留 REJECT 占位，不会在没有合适候选时自动选择其他地区。节点名称只能用于筛选，不能证明节点真实地理位置或运营商出口。
 
-## 7. 规则优先级
+## 8. 规则优先级
 
 规则顺序是配置行为的一部分。当前构建顺序如下：
 
@@ -266,7 +266,7 @@ Host.conf 保留 localhost、反向解析、.local 以及部分 Apple 域名的�
 
 规则按顺序匹配时，前面的规则可能决定后面规则无法再处理同一连接。例如，明确的 Social-HK 业务域名和 Telegram 锁定 IP 优先于 Privacy-WebRTC；国内 STUN 例外也优先于后续隐私规则。远程 China 域名集位于 Global 之前，因此它可能覆盖 Global 中部分相同域名；当前已明确保留 office.com 和 microsoftonline.com 的既有 DIRECT 行为，详见 [远程规则覆盖审查](docs/remote-overlaps.md)。
 
-## 8. 仓库结构与配置文件职责
+## 9. 仓库结构与配置文件职责
 
 仓库采用模块化维护，最终仍构建为一份 Shadowrocket 配置。
 
@@ -297,7 +297,7 @@ Host.conf 保留 localhost、反向解析、.local 以及部分 Apple 域名的�
 - Privacy-Exception.list / Privacy-WebRTC.list：常见 STUN UDP 端口的国内兼容例外和隐私处理。
 - Fallback.list / Final.list：国内 IP 兜底和最终策略。
 
-## 9. 上游规则与维护原则
+## 10. 上游规则与维护原则
 
 上游来源不是全部自动合并。当前 sources.yaml 将不同来源分为自动更新、人工审核和仅报告候选：
 
@@ -312,7 +312,7 @@ sources.lock.json 记录实际使用的上游 Commit、URL、条数和 SHA-256�
 
 更新上游后，应审查差异、规则优先级、远程覆盖和业务回归结果，再决定是否接受。不要把“上游更新成功”直接等同于“分流结果正确”。
 
-## 10. 构建与验证
+## 11. 构建与验证
 
 需要 Python 3.10 或更高版本。仓库使用 Python 脚本构建，不需要安装代理节点或额外运行时。
 
@@ -336,19 +336,15 @@ python scripts/validate.py --online
 
 GitHub Actions 会在相关分支 Push / Pull Request 时执行构建一致性与验证任务。上游更新流程会生成可审查的候选变更，而不是把所有社区规则直接自动灌入正式配置。
 
-## 11. 安装与使用
+## 12. 候选配置与发布状态
 
-1. 在 Shadowrocket 中先保留当前可用配置作为备份。
-2. 下载当前候选分支生成的 [Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/upgrade/v1.2.0-privacy-routing/dist/Shadowrocket.conf)。
-3. 将文件导入 Shadowrocket，并以配置模式使用。
-4. 使用自己的代理订阅/节点。仓库不包含节点信息、订阅地址或账号。
-5. 导入后检查策略组默认选择，重点确认 AI-US、Finance-HK、Finance-Global、Social-HK、Spotify-V1 和 WebRTC-Privacy。
-6. 按 [iPhone 验收清单](docs/acceptance.md) 检查国内业务、金融、AI、通讯、Spotify、Apple、DNS、IPv6 和 UDP。
-7. 如出现业务异常，先查看连接日志中的目标域名/IP、端口、协议和命中规则，再调整单条精确规则；不要一次性修改多个策略组。
+当前可供导入的文件是本分支构建产物 [dist/Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/upgrade/v1.2.0-privacy-routing/dist/Shadowrocket.conf)。它用于测试和验收，不代表稳定版。
 
-候选配置没有稳定订阅更新地址。只有在完成设备验收、审查并经维护者明确批准发布后，才应使用 release 分支的稳定 URL。当前不能把候选分支下载地址当作长期稳定订阅。
+稳定订阅地址只有在候选版通过验收、变更合并到 main、创建版本 Tag，并由发布流程成功更新 release 分支后才会生效。目前这些发布条件尚未完成，因此**不要使用或自行假定存在稳定订阅 URL**。
 
-## 12. 已知限制与验收状态
+安装、节点准备、策略组选择、日志验证和回滚步骤见本文开头的「使用方式」。
+
+## 13. 已知限制与验收状态
 
 v1.2.0 的代码、构建器和自动化测试已经覆盖规则解析、首匹配路由模型、隐私规则语法、固定上游校验和发布流程测试。但以下项目仍需要真实设备和网络环境验证：
 
@@ -374,7 +370,7 @@ v1.2.0 的代码、构建器和自动化测试已经覆盖规则解析、首匹�
 - [发布与回滚说明](docs/release.md)
 - [第三方规则来源声明](THIRD_PARTY_NOTICES.md)
 
-## 13. 版本与安全说明
+## 14. 版本与安全说明
 
 - 当前 VERSION 为 1.2.0，属于候选版本。
 - 不包含任何代理节点、机场订阅、个人账号或密码。
