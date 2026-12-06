@@ -7,6 +7,60 @@
 
 > v1.2.0 目前是开发候选配置，尚未完成 iPhone / Windows 实机验收，也未合并 main、创建正式 Tag 或发布稳定订阅。静态构建和自动化测试通过，不代表真实设备上的业务、DNS、IPv6、WebRTC 或节点出口已经验证通过。
 
+## 1. 使用方式
+
+本仓库提供的是**分流配置**，不是机场订阅或代理节点。首次使用按以下步骤操作：
+
+### 1.1 准备自己的节点
+
+1. 先在 Shadowrocket 中添加自己的代理节点或订阅，并确认节点可以正常连接。
+2. 仓库不包含节点、订阅链接、账号或密码；导入配置不会自动提供代理服务。
+3. 地区自动测速组和稳定组依赖节点名称筛选。建议节点名称包含「香港 / HK」「美国 / US」「新加坡 / SG」等地区标记，识别词表见 [config/regions.json](config/regions.json)。
+4. 如果节点名称无法识别，或同时包含多个地区标记，可能无法进入预期地区组。应先检查节点命名，再考虑调整地区词表。
+
+### 1.2 下载并导入配置
+
+- [下载 Shadowrocket.conf（v1.2.0 候选版）](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/upgrade/v1.2.0-privacy-routing/dist/Shadowrocket.conf)
+- [查看当前分支源码](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/tree/upgrade/v1.2.0-privacy-routing)
+
+在 iPhone 上打开配置文件链接，下载后通过系统分享菜单交给 Shadowrocket 导入。不同 iOS / Shadowrocket 版本的菜单名称可能略有区别，导入后确认配置出现在配置列表中。
+
+> **注意：** 这是开发分支的 v1.2.0 候选配置，尚未完成实机验收，也没有发布稳定订阅地址。候选文件用于测试，不要将其当作长期自动更新的稳定订阅。
+
+### 1.3 启用配置与检查策略组
+
+1. 导入前备份当前正在使用的配置，首次测试不要直接覆盖旧配置。
+2. 在 Shadowrocket 中选择刚导入的配置，并以配置模式启用。
+3. 确认自己的节点/订阅仍然可用。配置的 `[Proxy]` 部分不携带节点，节点由你自己的 Shadowrocket 订阅提供。
+4. 检查「🚀 节点选择」是否有可用代理，以及香港、美国、新加坡等自动测速组是否筛选到预期节点。
+5. **特别检查 HK-Stable、SG-Stable、US-Stable。** 这三个稳定组初始只有 `REJECT` 占位项，需要在组内手动选择真实节点后才能使用。Finance-Global 默认指向 SG-Stable；若没有先选入可用的新加坡节点，该业务可能被拒绝，不会自动回退到其他地区。
+6. 核对主要策略组默认值：Finance-HK 为 DIRECT，Finance-Global 为 SG-Stable，AI-US 为美国自动组，Social-HK 为香港自动组，Spotify-V1 为 DIRECT，WebRTC-Privacy 为 REJECT。
+
+### 1.4 检查实际分流
+
+不要只以“配置导入成功”作为验收。打开 Shadowrocket 的连接请求/流量日志，检查目标域名或 IP、端口、协议、命中规则和最终策略：
+
+- 国内常用 App 是否命中 DIRECT。
+- 香港金融和国际金融是否分别进入 Finance-HK、Finance-Global。
+- AI 服务是否命中 AI-US，实际出口是否符合预期。
+- WhatsApp、Telegram、Discord、Instagram、Threads 是否命中 Social-HK。
+- X、YouTube、Reddit 等普通海外服务是否跟随「🚀 节点选择」。
+- Spotify 是否命中 Spotify-V1，网页端和客户端是否使用一致策略。
+- WebRTC-Privacy 是否按当前选择处理匹配的 UDP 流量；切换策略后需重新建立连接。
+
+建议一次只验证一类业务。出现异常时先记录目标、协议、端口、命中规则和策略组，再做单项调整。完整测试项见 [iPhone 验收清单](docs/acceptance.md)。
+
+### 1.5 回滚
+
+如果导入后出现国内业务异常、金融出口不符合预期、节点组为空或 DNS/UDP 行为异常：
+
+1. 在 Shadowrocket 中切回导入前备份的旧配置。
+2. 恢复之前使用的策略组选择和网络设置。
+3. 断开旧连接后重新连接，再验证关键业务是否恢复。
+4. 不要在未定位原因时扩大 DIRECT 范围或关闭隐私规则来“快速修复”。
+
+详细回滚边界见 [发布与回滚说明](docs/release.md)。
+
 ## 2. 分流设计目标
 
 这份规则不是简单地把国内流量设为 DIRECT、国外流量设为 PROXY，而是按业务属性和实际使用场景分配出口。核心目标如下：
