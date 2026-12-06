@@ -15,6 +15,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build.py --check
+      - run: python scripts/build_mihomo.py --check
       - run: python scripts/validate.py
   online:
     runs-on: ubuntu-latest
