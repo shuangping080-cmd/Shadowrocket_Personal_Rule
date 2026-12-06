@@ -61,6 +61,10 @@
 
 详细回滚边界见 [发布与回滚说明](docs/release.md)。
 
+### 1.6 Mihomo / Clash Verge Rev / ECS
+
+地区词表同时用于 Mihomo。运行 `python scripts/build_mihomo.py` 生成 `dist/mihomo-regions.yaml`，将地区策略组合并到现有配置，不覆盖业务规则、DNS 或订阅。详见 [Mihomo 地区组使用说明](docs/mihomo-regions.md)。
+
 ## 2. 分流设计目标
 
 这份规则不是简单地把国内流量设为 DIRECT、国外流量设为 PROXY，而是按业务属性和实际使用场景分配出口。核心目标如下：
