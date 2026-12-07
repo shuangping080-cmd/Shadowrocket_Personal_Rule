@@ -13,8 +13,11 @@ from menu import language, select_modules, tr
 REQUIRED = {"base", "lan", "domestic", "global-fallback"}
 LOCAL = ROOT / "profiles"
 
-def selected_profile(name="iphone-default", enabled=None):
+def selected_profile(name="iphone-default", enabled=None, registered=None):
     base = profile_data()
+    if registered:
+        from custom_registry import extend
+        base = extend(base, registered)
     if name != base["id"]:
         require(bool(re.fullmatch(r"[A-Za-z0-9_-]+", name)), "invalid profile name")
         saved = read_json(LOCAL / (name + ".json"))
@@ -43,11 +46,12 @@ def check_selected(rules, profile):
         passed += 1
     return passed, skipped
 
-def interactive_selection(lang):
-    base, modules = module_catalog()
+def interactive_selection(lang, registered=None):
+    base = selected_profile(registered=registered)
+    base, modules = module_catalog(base)
     descriptions = {k: v["meta"]["description" if lang=="zh" else "name"] for k,v in modules.items()}
     enabled = select_modules(base["module_order"], base["enabled_modules"], REQUIRED, descriptions, lang)
-    return selected_profile(enabled=list(enabled))
+    return selected_profile(enabled=list(enabled), registered=registered)
 
 def save_selection(name, profile, lang="en"):
     require(bool(re.fullmatch(r"[A-Za-z0-9_-]+", name)) and name != "iphone-default", "invalid custom profile name")
@@ -64,17 +68,30 @@ def main():
     modes.add_argument("--interactive", action="store_true")
     p.add_argument("--lang", choices=["en","zh"], default="en")
     p.add_argument("--profile", default="iphone-default")
+    p.add_argument("--enable", action="append", default=[], metavar="MODULE")
     p.add_argument("--disable", action="append", default=[], metavar="MODULE")
     p.add_argument("--output", type=Path)
     p.add_argument("--update-url")
     a = p.parse_args()
     require(not a.interactive or (a.profile == "iphone-default" and not a.disable), "interactive cannot combine with profile/disable")
     lang = language() if a.interactive else a.lang
-    profile = interactive_selection(lang) if a.interactive else selected_profile(a.profile)
+    registered = {}
+    if a.interactive or a.profile != "iphone-default" or a.enable:
+        from custom_registry import discover
+        registered = discover(write=not (a.dry_run or a.check))
+        status("INFO", tr(lang,f"Custom modules: {len(registered)}",f"个人模块：{len(registered)}"))
+        for module in registered.values():
+            print("  + " + module["meta"]["name"])
+    profile = interactive_selection(lang, registered) if a.interactive else selected_profile(a.profile, registered=registered)
+    if a.enable:
+        wanted = [x if x in profile["module_order"] else "custom-"+x.lower() for x in a.enable]
+        require(set(wanted) <= set(profile["module_order"]), "unknown module")
+        profile = selected_profile(enabled=list(set(profile["enabled_modules"])|set(wanted)), registered=registered)
     if a.disable:
+        a.disable = [x if x in profile["module_order"] else "custom-"+x.lower() for x in a.disable]
         require(set(a.disable) <= set(profile["module_order"]), "unknown module")
-        profile = selected_profile(enabled=[x for x in profile["enabled_modules"] if x not in a.disable])
-    custom = a.interactive or a.profile != "iphone-default" or bool(a.disable) or set(profile["enabled_modules"]) != set(profile["module_order"])
+        profile = selected_profile(enabled=[x for x in profile["enabled_modules"] if x not in a.disable], registered=registered)
+    custom = a.interactive or a.profile != "iphone-default" or bool(a.disable) or bool(a.enable) or bool(registered) or set(profile["enabled_modules"]) != set(profile["module_order"])
     output = a.output or (ROOT / "dist/Shadowrocket-Custom.local.conf" if custom else OUTPUT)
     require(not custom or output.resolve() != OUTPUT.resolve(), "custom builds cannot overwrite the default distribution")
     require(not custom or a.update_url is None, "custom builds must not use the default release update URL")
@@ -88,6 +105,14 @@ def main():
     with readable_warnings():
         config, rules = compile_config(update_url=a.update_url, profile=profile)
         count, skipped = check_selected(rules, profile) if custom else (run_cases(rules), 0)
+        if registered:
+            for mid, module in registered.items():
+                if mid not in profile["enabled_modules"]: continue
+                for item in module["sections"][0]["rules"]:
+                    kind, value = item["type"], item["value"]
+                    query = {"ip": str(__import__("ipaddress").ip_network(value).network_address)} if kind.startswith("IP-CIDR") else {"domain":value if kind != "DOMAIN-KEYWORD" else value+".example.invalid"}
+                    require(match(rules, **query)==item["policy"], f"custom route shadowed: {value}")
+                    count += 1
     status("OK", tr(lang,"Structure, dependencies, policies and rule order","结构、依赖、策略及规则顺序验证通过"))
     status("OK", tr(lang,f"Offline routing cases: {count} passed",f"离线路由测试：{count} 项通过"))
     if custom: status("INFO", tr(lang,f"{skipped} cases skipped (disabled modules or online-only)",f"跳过 {skipped} 项（模块未启用或需在线数据）"))

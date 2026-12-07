@@ -50,6 +50,9 @@ def module_catalog(profile=None):
     require(len(enabled) == len(set(enabled)) and set(enabled) <= set(order), "invalid enabled_modules")
     modules = {}
     for module_id in order:
+        if module_id in profile.get("_custom_modules", {}):
+            modules[module_id] = profile["_custom_modules"][module_id]
+            continue
         path = MODULES / module_id / "module.json"
         require(path.is_file(), f"missing module metadata: {module_id}")
         meta = read_json(path)
@@ -257,6 +260,8 @@ def section_lines(section_id):
 
 def routing_rows(lock, profile=None):
     profile, sections = _module_sections(profile)
+    custom_rules = [rule(_render_rule_data(item)) for mid in profile.get("_custom_modules", {})
+                    if mid in sections for item in sections[mid]["rules"]]
     for section_id in profile["rule_order"]:
         if section_id not in sections:
             continue
@@ -275,7 +280,11 @@ def routing_rows(lock, profile=None):
                 kind, policy = spec["type"], spec["policy"]
                 yield section["label"], [f"{kind},{row['url']},{policy}"]
         else:
-            yield section["label"], [_render_rule_data(item) for item in section["rules"]]
+            values = [_render_rule_data(item) for item in section["rules"]]
+            if section_id == "global" and custom_rules:
+                from custom_registry import filter_global
+                values = filter_global(values, custom_rules)
+            yield section["label"], values
 
 
 def general_lines():

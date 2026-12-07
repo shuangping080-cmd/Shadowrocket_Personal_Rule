@@ -1,0 +1,20 @@
+[Module]
+name = Netflix-US
+description = Netflix streaming
+enabled = true
+
+[Proxy Group]
+type = select
+policies = US,HK,JP,SG,PROXY,DIRECT,REJECT
+default = US
+
+[Rule]
+netflix.com
+netflix.net
+nflxvideo.net
+nflximg.net
+nflximg.com
+nflxext.com
+nflxso.net
+# DOMAIN,api.netflix.com
+# RULE-SET,https://raw.githubusercontent.com/owner/repo/main/rules.list

@@ -115,3 +115,7 @@ python scripts/build.py --profile my-iphone
 ### 双语键盘菜单与上游锁对比
 
 交互启动时先选择 English / 简体中文。支持方向键、空格切换、A 全选、M 最小组合、Enter 确认、Q 退出；不支持键盘控制的终端自动使用编号输入。上游阶段比较 lock.json 中全部五个已锁定来源（包括 Apple），而非 Shadowrocket 客户端缓存。逐来源展示数量与变更样例，汇总新增/删除。相同内容不更新 lock；确认后应用同一次已验证的快照，不重新抓取。独立命令：`python scripts/update.py --all-locked --lang zh`。
+
+## 个人规则模板
+
+Windows: `copy templates\custom-module.txt custom\Netflix-US.txt`，编辑后运行 `python scripts/build.py --interactive`。也可使用 JSON 模板。支持 PROXY、DIRECT、REJECT、HK/TW/JP/US/SG/KR/DE/UK/NL/OTHER 和 HK/SG/US-STABLE。默认构建不读取个人目录；交互、已保存 Profile 或 `--enable Netflix-US` 自动加载个人模板。`python scripts/import_module.py --refresh` 刷新个人远程锁定快照。远程仅支持 raw GitHub URL，下载后展开为静态规则，缓存 Commit URL、SHA256、内容和数量；不输出可变 URL。不支持的规则语法报错。个人文件与缓存不提交。普通 Global 精确重复项在启用个人规则时移除，关闭后恢复；其他冲突由构建器拒绝。个人远程更新独立于官方 lock.json。
