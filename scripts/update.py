@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 from model import (COMMIT, LOCK, MANIFEST, OUTPUT, REMOTE, ROOT, compile_config, hostname,
-                   match, matches_domain, read_json, require, rule, run_cases, source_url, telegram_networks, predicate)
+                   match, matches_domain, read_json, require, rule, run_cases, source_url, telegram_networks, predicate, section_lines)
 from predicates import leaves
 
 @dataclass
@@ -210,8 +210,8 @@ def update(args):
                 baseline=old_data.entries
             added,removed=data.entries-baseline,baseline-data.entries
             if name == "China":
-                from model import lines
-                glob=[rule(l) for l in lines(ROOT/"rules/Global.list")]
+                from model import section_lines
+                glob=[rule(l) for l in section_lines("global")]
                 for new_name in sorted(added):
                     host=new_name.lstrip(".")
                     for g in glob:
