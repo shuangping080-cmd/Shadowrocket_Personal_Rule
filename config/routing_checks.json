@@ -486,5 +486,40 @@
     "domain": "www.icloud.com",
     "expected": "🍏 苹果服务",
     "module": "apple"
+  },
+  {
+    "domain": "seed.siri.apple.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "seed-sequoia.siri.apple.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "seed-swallow.siri.apple.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "api-siri-prod.apple.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "mask-api.fe2.apple-dns.net",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "apple-carry-relay.cloudflare.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "probe.icloud.com",
+    "expected": "Apple-Special",
+    "module": "apple"
   }
 ]
