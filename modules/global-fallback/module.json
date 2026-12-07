@@ -6,5 +6,6 @@
   "enabled_by_default": true,
   "dependencies": [
     "base"
-  ]
+  ],
+  "rules_file": "rules.json"
 }
