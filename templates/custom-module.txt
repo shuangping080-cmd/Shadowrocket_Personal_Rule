@@ -1,76 +1,28 @@
-# ============================================================
-# Shadowrocket Personal Rule - Custom Module Template
-# Shadowrocket 个人自定义分流模块模板
-# ============================================================
-# 1. 复制本文件到 custom/ 目录，按需求编辑。
-# 2. 使用 UTF-8 编码保存；# 或 ; 开头的整行是注释。
-# 3. 执行 python scripts/import_module.py --check
-# 4. 执行 python scripts/build.py --interactive
-# ============================================================
+# 自定义分流模板 | Custom Module
+# 复制到 custom/，修改后以 UTF-8 保存。
+# 构建：python scripts/build.py --interactive
 
 [Module]
-
-# 模块名称 = 最终策略组名称，与文件名无关。
-# 1-64 个英文字母、数字、下划线或连字符；首字符为字母或数字。
+# name 为策略组名称；enabled: true / false
 name = Netflix-US
-
-# 模块描述 / Description
 description = Netflix streaming
-
-# true：默认选中；false：默认不选中，可手动启用。
 enabled = true
 
-
 [Proxy Group]
-
-# ------------------------------------------------------------
-# Type / 策略组类型
-# ------------------------------------------------------------
-# select       : 手动选择（当前模板支持）
-# url-test     : 自动测速（当前模板暂不支持）
-# fallback     : 故障转移（当前模板暂不支持）
-# load-balance : 负载均衡（当前模板暂不支持）
-# 地区自动测速由已有 Base 地区策略组提供。
-
+# type: select（当前仅支持手动选择）
 type = select
-
-# ------------------------------------------------------------
-# Policies / 可用出口
-# ------------------------------------------------------------
-# PROXY     : 项目主代理策略组
-# DIRECT    : 直接连接
-# REJECT    : 拒绝连接
-#
-# HK        : 香港
-# TW        : 台湾
-# JP        : 日本
-# US        : 美国
-# SG        : 新加坡
-# KR        : 韩国
-# DE        : 德国
-# UK        : 英国
-# NL        : 荷兰
-# OTHER     : 其他地区
-#
-# HK-STABLE : 香港手动稳定节点
-# SG-STABLE : 新加坡手动稳定节点
-# US-STABLE : 美国手动稳定节点
-#
-# 使用英文逗号分隔，不重复填写；default 必须包含于 policies。
-
+# 可选策略：PROXY,DIRECT,REJECT
+# 地区：HK,TW,JP,US,SG,KR,DE,UK,NL,OTHER
+# 稳定节点：HK-STABLE,SG-STABLE,US-STABLE
 policies = US,HK,JP,SG,PROXY,DIRECT,REJECT
+# default 必须在 policies 中
 default = US
 
-
 [Rule]
-
-# ------------------------------------------------------------
-# 1. Domain Suffix / 域名后缀
-# ------------------------------------------------------------
-# 裸域名、*.example.com、.example.com 均按域名后缀匹配。
+# 域名：裸域名为后缀匹配，也支持以下格式
+# DOMAIN,api.example.com
 # DOMAIN-SUFFIX,example.com
-# 以下为 Netflix 示例，可替换为自己的业务域名。
-
+# DOMAIN-KEYWORD,example
 netflix.com
 netflix.net
 nflxvideo.net
@@ -79,69 +31,14 @@ nflximg.com
 nflxext.com
 nflxso.net
 
-# ------------------------------------------------------------
-# 2. Exact Domain / 精确域名
-# ------------------------------------------------------------
-# 只匹配指定域名，不包含其子域名。
-# DOMAIN,api.example.com
-# DOMAIN,login.example.com
-
-# ------------------------------------------------------------
-# 3. Domain Keyword / 域名关键词
-# ------------------------------------------------------------
-# 匹配范围较广，谨慎使用。
-# DOMAIN-KEYWORD,example
-
-# ------------------------------------------------------------
-# 4. IPv4 Address / 单个 IPv4 地址
-# ------------------------------------------------------------
-# 裸 IPv4 自动转换为 /32，并附加 no-resolve。
+# IP：支持 IPv4、IPv6、CIDR，自动添加 no-resolve
 # 203.0.113.10
-# IP-CIDR,203.0.113.10/32
-# IP-CIDR,203.0.113.10/32,no-resolve
-
-# ------------------------------------------------------------
-# 5. IPv4 CIDR / IPv4 网段
-# ------------------------------------------------------------
-# 必须使用规范网络地址，自动附加 no-resolve。
 # 203.0.113.0/24
-# 198.51.100.0/24
-# IP-CIDR,192.0.2.0/24
-# IP-CIDR,192.0.2.0/24,no-resolve
-
-# ------------------------------------------------------------
-# 6. IPv6 Address / 单个 IPv6 地址
-# ------------------------------------------------------------
-# 裸 IPv6 自动转换为 /128，并附加 no-resolve。
 # 2001:db8::10
-# IP-CIDR6,2001:db8::10/128,no-resolve
+# 2001:db8::/32
+# IP-CIDR,203.0.113.0/24
+# IP-CIDR6,2001:db8::/32
 
-# ------------------------------------------------------------
-# 7. IPv6 CIDR / IPv6 网段
-# ------------------------------------------------------------
-# 2001:db8:1234::/48
-# IP-CIDR6,2001:db8:1234::/48,no-resolve
-#
-# 上述 IP 为文档示例，非 Netflix 真实地址。
-# 不支持 /0 全网段；不要在规则末尾填写策略组名称。
-
-# ------------------------------------------------------------
-# 8. Remote Rule Set / 远程规则集
-# ------------------------------------------------------------
-# 仅支持 raw.githubusercontent.com HTTPS 地址。
-# 自动锁定 Commit、缓存 SHA256 和内容，展开为本地规则。
-# RULE-SET：包含已支持的带类型规则。
-# DOMAIN-SET：纯域名列表；裸域名为精确匹配，前导点为后缀。
-# 裸 URL：逐行解析规则内容。
+# 远程规则：支持 GitHub Raw URL，自动锁定并展开
 # RULE-SET,https://raw.githubusercontent.com/owner/repo/main/rules.list
 # DOMAIN-SET,https://raw.githubusercontent.com/owner/repo/main/domains.list
-# https://raw.githubusercontent.com/owner/repo/main/rules.list
-#
-# 刷新个人远程快照：python scripts/import_module.py --refresh
-#
-# 暂不支持 IP-ASN、GEOIP、USER-AGENT、AND/OR/NOT 等自定义规则。
-# FINAL 由官方兜底模块管理，不可在个人模板中定义。
-
-# ============================================================
-# End of Custom Module
-# ============================================================
