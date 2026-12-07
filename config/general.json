@@ -3,7 +3,7 @@
   "settings": [
     {
       "key": "bypass-system",
-      "value": "true"
+      "value": "false"
     },
     {
       "key": "skip-proxy",
