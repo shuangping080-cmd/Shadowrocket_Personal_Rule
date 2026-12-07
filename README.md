@@ -1,8 +1,8 @@
 # Shadowrocket Personal Rules
 
-个人 Shadowrocket 分流配置。仓库采用 JSON 模块化维护，构建后生成一份完整的 \`dist/Shadowrocket.conf\`，供 iPhone Shadowrocket 导入。
+个人 Shadowrocket 分流配置。仓库采用 JSON 模块化维护，构建后生成一份完整的 `dist/Shadowrocket.conf`，供 iPhone Shadowrocket 导入。
 
-当前默认配置：\`iphone-default\` · v1.2.0
+当前默认配置：`iphone-default` · v1.2.0
 
 ## 使用方式
 
@@ -10,7 +10,7 @@
 2. 下载 [dist/Shadowrocket.conf](dist/Shadowrocket.conf)。
 3. 导入配置并选择该配置。
 4. 将全局路由设为「配置」，开启连接。
-5. 在策略组中确认地区节点可用；国际金融使用前，先在 \`SG-Stable\` 中手动选择可信节点。
+5. 在策略组中确认地区节点可用；国际金融使用前，先在 `SG-Stable` 中手动选择可信节点。
 6. 查看连接日志，确认实际命中的规则和出口。
 
 本项目只提供分流配置，不提供节点、机场订阅或账号凭据。节点名称匹配不等于真实出口地区验证。
@@ -32,14 +32,14 @@
 ### DNS 与隐私
 
 - 代理 DNS 使用 Cloudflare DoH，备用 Google DoH；系统 DNS 和代理 DNS 的使用路径按配置区分。
-- \`hijack-dns = :53\` 处理进入隧道的传统 DNS 53 请求，不代表拦截应用 DoH、DoT 或 HTTPDNS。
-- QUIC 按 \`block-quic\` 设置控制。
+- `hijack-dns = :53` 处理进入隧道的传统 DNS 53 请求，不代表拦截应用 DoH、DoT 或 HTTPDNS。
+- QUIC 按 `block-quic` 设置控制。
 - WebRTC 模块仅覆盖明确列出的 UDP 端口及规则范围，不是全局防泄露保证。
 - IPv6 配置项不代表设备所有网络路径均被禁用。
 
 ## 模块化结构
 
-\`\`\`text
+```text
 config/
   profile.json          # 唯一构建配置：模块启用、代理组顺序、规则顺序
   general.json          # [General]
@@ -75,28 +75,39 @@ scripts/
 
 dist/
   Shadowrocket.conf     # 最终导入文件
-\`\`\`
+```
 
 ## 构建与验证
 
 需要 Python 3.10 或更新版本；常规构建不需要第三方 Python 依赖。
 
-\`\`\`bash
+```bash
 python scripts/validate.py
 python scripts/build.py
 python scripts/build.py --dry-run
 python scripts/build.py --check
 python scripts/build.py --profile iphone-default
-\`\`\`
+```
 
-构建器按 \`profile.json\` 中的 \`module_order\`、\`proxy_group_order\` 和 \`rule_order\` 工作，不依赖文件名排序。修改规则后应先运行验证，再在 iPhone 上检查策略组和连接日志。
+构建器按 `profile.json` 中的 `module_order`、`proxy_group_order` 和 `rule_order` 工作，不依赖文件名排序。修改规则后应先运行验证，再在 iPhone 上检查策略组和连接日志。
 
 ## 上游来源与维护
 
-远程规则使用 \`sources/manifest.json\` 声明来源，\`sources/lock.json\` 锁定不可变 Commit、SHA-256 和数量。自动更新只生成可审查的候选，不会自动把社交或 Spotify 候选导入正式规则。
+远程规则使用 `sources/manifest.json` 声明来源，`sources/lock.json` 锁定不可变 Commit、SHA-256 和数量。自动更新只生成可审查的候选，不会自动把社交或 Spotify 候选导入正式规则。
 
 第三方规则来源与许可说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 版本
 
 当前模块化迁移以 Shadowrocket v1.2.0 的输出为行为基准。迁移期间不改变业务分流策略；Mihomo 不属于本次 Shadowrocket JSON 重构范围。
+
+## 交互式构建
+
+```powershell
+python scripts/build.py --interactive
+python scripts/build.py --disable spotify --dry-run
+python scripts/build.py --disable spotify
+python scripts/build.py --profile my-iphone
+```
+
+交互菜单支持数字切换、A 全选、M 最小组合。Base、LAN、Domestic、Global-Fallback 必选。自定义选择保存在 profiles/*.json（本地忽略），输出为 dist/Shadowrocket-Custom.local.conf，不覆盖正式配置。默认构建及 CI 继续执行完整回归；自定义构建只执行启用模块的离线路由用例，跳过项会明确显示。上游检查和写入需分别确认，仍使用默认配置的严格验证。

@@ -18,3 +18,5 @@ nodes.private.conf
 *.local.conf
 apps-user.json
 upstream-update.md
+
+profiles/*.json

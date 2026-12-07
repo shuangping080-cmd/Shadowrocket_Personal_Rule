@@ -1,5 +1,6 @@
 """Fetch validated snapshots and create reviewable local changes. Never publishes."""
 import argparse
+from console import heading, status, readable_warnings
 import concurrent.futures
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -254,8 +255,11 @@ def main():
     a=p.parse_args()
     require(not (a.only and a.report_only), "--only cannot combine with --report-only")
     if a.bootstrap: require(not LOCK.exists(),"bootstrap cannot replace an existing lock")
-    if a.report_only: report_candidates(read_json(MANIFEST)["sources"])
-    else: update(a)
+    heading('Shadowrocket / Upstream sources')
+    status('INFO', 'Apply mode' if a.write else 'Review mode; no lock changes')
+    with readable_warnings():
+        if a.report_only: report_candidates(read_json(MANIFEST)["sources"])
+        else: update(a)
 
 if __name__=="__main__":
     main()

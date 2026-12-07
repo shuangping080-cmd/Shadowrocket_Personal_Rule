@@ -172,8 +172,8 @@ def regexes():
         require("," not in item, "group regex cannot contain an unescaped config delimiter")
     return pattern
 
-def groups():
-    profile, modules = module_catalog()
+def groups(profile=None):
+    profile, modules = module_catalog(profile)
     enabled = set(profile["enabled_modules"])
     found = {group["id"]: group for module_id, data in modules.items() if module_id in enabled
              for group in data["groups"]}
@@ -255,8 +255,8 @@ def section_lines(section_id):
     return [_render_rule_data(item) for item in sections[section_id].get("rules", [])]
 
 
-def routing_rows(lock):
-    profile, sections = _module_sections()
+def routing_rows(lock, profile=None):
+    profile, sections = _module_sections(profile)
     for section_id in profile["rule_order"]:
         if section_id not in sections:
             continue
@@ -271,7 +271,8 @@ def routing_rows(lock):
                     for net in telegram_networks(row["cidrs"])
                 ]
             else:
-                kind, policy = REMOTE[source_id]
+                spec = profile["remote_sources"][source_id]
+                kind, policy = spec["type"], spec["policy"]
                 yield section["label"], [f"{kind},{row['url']},{policy}"]
         else:
             yield section["label"], [_render_rule_data(item) for item in section["rules"]]
@@ -386,13 +387,13 @@ def validate_rules(rows, allowed, manifest):
                       RuntimeWarning, stacklevel=2)
     return [r for r,_ in previous]
 
-def compile_config(lock=None, update_url=None, profile_name=None):
-    profile, _ = module_catalog()
+def compile_config(lock=None, update_url=None, profile_name=None, profile=None):
+    profile, _ = module_catalog(profile)
     if profile_name is not None:
         require(profile_name == profile["id"], f"unknown profile: {profile_name}")
     manifest = read_json(MANIFEST)
     lock = validate_lock(read_json(LOCK) if lock is None else lock, manifest)
-    group = groups()
+    group = groups(profile)
     group_names = group_graph(group)
     general = general_lines()
     general_keys = [asign(line)[0].lower() for line in general]
@@ -405,7 +406,7 @@ def compile_config(lock=None, update_url=None, profile_name=None):
         require(not any(line.startswith("[") for line in fragment), "section injection is not allowed")
     version = (ROOT / "VERSION").read_text().strip()
     require(re.fullmatch(r"\d+\.\d+\.\d+", version), "invalid VERSION")
-    rows = list(routing_rows(lock))
+    rows = list(routing_rows(lock, profile))
     rules = validate_rules(rows, set(group_names) | SPECIAL, manifest)
     head = [f"# Shadowrocket-Personal-Rules v{version}",
             "# Generated from JSON modules; edit config/, modules/ and sources/.",
