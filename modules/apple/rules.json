@@ -66,6 +66,16 @@
           "policy": "Apple-Special"
         },
         {
+          "type": "DOMAIN",
+          "value": "gateway.icloud.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "apple-relay.akamaized.net",
+          "policy": "Apple-Special"
+        },
+        {
           "type": "DOMAIN-SUFFIX",
           "value": "push.apple.com",
           "policy": "🍎 苹果推送"
