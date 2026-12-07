@@ -34,14 +34,12 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 
 ## 模块化使用
 
-模块化工具位于 [开发分支](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/tree/refactor/shadowrocket-json-modules)，main 仅提供正式配置与使用说明。
-
 需要 Git 和 Python 3.10+，无需额外 Python 依赖。
 
-### 1. 下载开发分支
+### 1. 下载仓库
 
 ```bash
-git clone -b refactor/shadowrocket-json-modules https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule.git
+git clone https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule.git
 cd Shadowrocket_Personal_Rule
 ```
 
@@ -59,7 +57,7 @@ python scripts/build.py --interactive
 
 ### 3. 添加个人模块（可选）
 
-将 [TXT 模板](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/blob/refactor/shadowrocket-json-modules/templates/custom-module.txt) 或 [JSON 模板](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/blob/refactor/shadowrocket-json-modules/templates/custom-module.json) 复制到 `custom/`，例如 Windows CMD：
+将 [TXT 模板](templates/custom-module.txt) 或 [JSON 模板](templates/custom-module.json) 复制到 `custom/`，例如 Windows CMD：
 
 ```cmd
 copy templates\custom-module.txt custom\Netflix-US.txt
@@ -96,11 +94,11 @@ nflxvideo.net
 | `python scripts/update.py --all-locked --lang zh` | 检查官方上游锁定规则 |
 | `python scripts/import_module.py --refresh` | 刷新个人远程规则快照 |
 
-## 开发分支目录
+## 项目目录
 
 | 目录 | 用途 |
 | --- | --- |
-| config/ | 全局配置、地区及策略索引 |
+| config/ | 全局配置、地区及策略索引、构建路由校验 |
 | modules/ | 内置业务模块 |
 | templates/ | 个人模块模板 |
 | custom/ | 用户个人规则 |
@@ -108,4 +106,4 @@ nflxvideo.net
 | scripts/ | 导入、构建与更新工具 |
 | dist/ | 生成的 CONF |
 
-正式配置与个人配置独立维护；个人模板、Profile 和缓存默认不提交。第三方规则来源及许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+main 提供完整用户构建工具，开发测试与 CI 保留在 [开发分支](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/tree/refactor/shadowrocket-json-modules)。正式配置与个人配置独立维护；个人模板、Profile 和缓存默认不提交。第三方规则来源及许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

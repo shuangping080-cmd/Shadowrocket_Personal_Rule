@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "lan",
+  "name": "LAN routing",
+  "description": "局域网、私有地址及本机服务直连",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "rules_file": "rules.json"
+}

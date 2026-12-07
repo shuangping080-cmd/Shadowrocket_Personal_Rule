@@ -1,0 +1,18 @@
+{
+  "PROXY": "main",
+  "DIRECT": "DIRECT",
+  "REJECT": "REJECT",
+  "HK": "hk-auto",
+  "TW": "tw-auto",
+  "JP": "jp-auto",
+  "US": "us-auto",
+  "SG": "sg-auto",
+  "KR": "kr-auto",
+  "DE": "de-auto",
+  "UK": "uk-auto",
+  "NL": "nl-auto",
+  "OTHER": "other-auto",
+  "HK-STABLE": "hk-stable",
+  "SG-STABLE": "sg-stable",
+  "US-STABLE": "us-stable"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "finance-hk",
+  "name": "Hong Kong finance",
+  "description": "香港银行及金融服务独立分流",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
+}

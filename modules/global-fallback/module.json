@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "global-fallback",
+  "name": "Global and final routing",
+  "description": "普通海外服务、覆盖例外及 FINAL 兜底",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "rules_file": "rules.json"
+}

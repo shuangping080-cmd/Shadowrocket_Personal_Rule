@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "social-hk",
+      "name": "Social-HK",
+      "type": "select",
+      "proxies": [
+        "🇭🇰 香港节点"
+      ],
+      "options": [
+        {
+          "key": "policy-select-name",
+          "value": "🇭🇰 香港节点"
+        }
+      ]
+    }
+  ]
+}

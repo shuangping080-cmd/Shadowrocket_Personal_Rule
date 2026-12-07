@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "finance-global",
+      "name": "Finance-Global",
+      "type": "select",
+      "proxies": [
+        "SG-Stable",
+        "DIRECT"
+      ],
+      "options": [
+        {
+          "key": "policy-select-name",
+          "value": "SG-Stable"
+        }
+      ]
+    }
+  ]
+}

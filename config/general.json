@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "settings": [
+    {
+      "key": "bypass-system",
+      "value": "true"
+    },
+    {
+      "key": "skip-proxy",
+      "value": "192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,localhost.weixin.qq.com,*.local,*.in-addr.arpa,*.ip6.arpa,*._dns-sd._udp.*.in-addr.arpa,captive.apple.com,*.icloud-content.com,*.apple-cloudkit.com,*.cdn-apple.com,*.ccb.com,*.abchina.com.cn,*.psbc.com"
+    },
+    {
+      "key": "tun-excluded-routes",
+      "value": "10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32, 239.255.255.250/32"
+    },
+    {
+      "key": "dns-server",
+      "value": "https://cloudflare-dns.com/dns-query#proxy"
+    },
+    {
+      "key": "fallback-dns-server",
+      "value": "https://dns.google/dns-query#proxy"
+    },
+    {
+      "key": "ipv6",
+      "value": "false"
+    },
+    {
+      "key": "prefer-ipv6",
+      "value": "false"
+    },
+    {
+      "key": "always-real-ip",
+      "value": "localhost,*.local,*.in-addr.arpa,*.ip6.arpa,localhost.weixin.qq.com,dns.weixin.qq.com,dns.weixin.qq.com.cn,multimedia.nt.qq.com.cn,qpic.cn,*.qpic.cn,qlogo.cn,*.qlogo.cn"
+    },
+    {
+      "key": "dns-fallback-system",
+      "value": "false"
+    },
+    {
+      "key": "dns-direct-system",
+      "value": "true"
+    },
+    {
+      "key": "icmp-auto-reply",
+      "value": "true"
+    },
+    {
+      "key": "always-reject-url-rewrite",
+      "value": "false"
+    },
+    {
+      "key": "private-ip-answer",
+      "value": "true"
+    },
+    {
+      "key": "dns-direct-fallback-proxy",
+      "value": "false"
+    },
+    {
+      "key": "udp-policy-not-supported-behaviour",
+      "value": "REJECT"
+    },
+    {
+      "key": "hijack-dns",
+      "value": ":53"
+    },
+    {
+      "key": "block-quic",
+      "value": "all-proxy"
+    }
+  ]
+}

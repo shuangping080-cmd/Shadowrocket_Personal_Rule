@@ -1,0 +1,44 @@
+# 自定义分流模板 | Custom Module
+# 复制到 custom/，修改后以 UTF-8 保存。
+# 构建：python scripts/build.py --interactive
+
+[Module]
+# name 为策略组名称；enabled: true / false
+name = Netflix-US
+description = Netflix streaming
+enabled = true
+
+[Proxy Group]
+# type: select（当前仅支持手动选择）
+type = select
+# 可选策略：PROXY,DIRECT,REJECT
+# 地区：HK,TW,JP,US,SG,KR,DE,UK,NL,OTHER
+# 稳定节点：HK-STABLE,SG-STABLE,US-STABLE
+policies = US,HK,JP,SG,PROXY,DIRECT,REJECT
+# default 必须在 policies 中
+default = US
+
+[Rule]
+# 域名：裸域名为后缀匹配，也支持以下格式
+# DOMAIN,api.example.com
+# DOMAIN-SUFFIX,example.com
+# DOMAIN-KEYWORD,example
+netflix.com
+netflix.net
+nflxvideo.net
+nflximg.net
+nflximg.com
+nflxext.com
+nflxso.net
+
+# IP：支持 IPv4、IPv6、CIDR，自动添加 no-resolve
+# 203.0.113.10
+# 203.0.113.0/24
+# 2001:db8::10
+# 2001:db8::/32
+# IP-CIDR,203.0.113.0/24
+# IP-CIDR6,2001:db8::/32
+
+# 远程规则：支持 GitHub Raw URL，自动锁定并展开
+# RULE-SET,https://raw.githubusercontent.com/owner/repo/main/rules.list
+# DOMAIN-SET,https://raw.githubusercontent.com/owner/repo/main/domains.list

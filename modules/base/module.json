@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "base",
+  "name": "Base and regional node selection",
+  "description": "基础节点、地区自动测速及稳定节点选择",
+  "enabled_by_default": true,
+  "dependencies": [],
+  "proxy_groups_file": "proxy-groups.json"
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "spotify",
+      "label": "Spotify",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "byspotify.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pscdn.co",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "scdn.co",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spoti.fi",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify-com.akamaized.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify-everywhere.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify.app.link",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify.design",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifycdn.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifycdn.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifycharts.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifycodes.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifyforbrands.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifyjobs.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotifynewsroom.jp",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotilocal.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tospotify.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify.link",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "spotify-alternate.app.link",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "audio4-ak-spotify-com.akamaized.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "cdn-spotify-experiments.conductrics.com",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "heads-ak-spotify-com.akamaized.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "spotify.com.edgesuite.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "spotify.map.fastly.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "spotify.map.fastlylb.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "audio-ak-spotify-com.akamaized.net",
+          "policy": "Spotify-V1"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "heads4-ak-spotify-com.akamaized.net",
+          "policy": "Spotify-V1"
+        }
+      ]
+    }
+  ]
+}
