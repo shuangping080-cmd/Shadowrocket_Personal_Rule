@@ -446,5 +446,45 @@
     "dst_port": 3478,
     "expected": "Social-HK",
     "module": "social-hk"
+  },
+  {
+    "domain": "gateway.icloud.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "apple-relay.akamaized.net",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "apple-relay.apple.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "apple-relay.cloudflare.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "apple-relay.fastly-edge.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "cp4.cloudflare.com",
+    "expected": "Apple-Special",
+    "module": "apple"
+  },
+  {
+    "domain": "cds.apple.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "www.icloud.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
   }
 ]
