@@ -67,7 +67,7 @@
     },
     {
       "key": "block-quic",
-      "value": "all-proxy"
+      "value": "always-allow"
     }
   ]
 }
