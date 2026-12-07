@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "social-hk",
+  "name": "Overseas communication",
+  "description": "海外通讯及社交服务使用香港策略，包含 Telegram IP",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
+}

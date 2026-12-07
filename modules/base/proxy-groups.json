@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "main",
+      "name": "🚀 节点选择",
+      "type": "select",
+      "proxies": [
+        "PROXY",
+        "🇭🇰 香港节点",
+        "🇸🇬 新加坡节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇰🇷 韩国节点",
+        "🇩🇪 德国节点",
+        "🇬🇧 英国节点",
+        "🇳🇱 荷兰节点",
+        "🌐 其他节点"
+      ],
+      "options": [
+        {
+          "key": "policy-select-name",
+          "value": "PROXY"
+        }
+      ]
+    },
+    {
+      "id": "hk-auto",
+      "name": "🇭🇰 香港节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "HK"
+        }
+      ]
+    },
+    {
+      "id": "tw-auto",
+      "name": "🇹🇼 台湾节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "TW"
+        }
+      ]
+    },
+    {
+      "id": "jp-auto",
+      "name": "🇯🇵 日本节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "JP"
+        }
+      ]
+    },
+    {
+      "id": "us-auto",
+      "name": "🇺🇸 美国节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "US"
+        }
+      ]
+    },
+    {
+      "id": "sg-auto",
+      "name": "🇸🇬 新加坡节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "SG"
+        }
+      ]
+    },
+    {
+      "id": "other-auto",
+      "name": "🌐 其他节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "OTHER"
+        }
+      ]
+    },
+    {
+      "id": "kr-auto",
+      "name": "🇰🇷 韩国节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "KR"
+        }
+      ]
+    },
+    {
+      "id": "de-auto",
+      "name": "🇩🇪 德国节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "DE"
+        }
+      ]
+    },
+    {
+      "id": "uk-auto",
+      "name": "🇬🇧 英国节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "UK"
+        }
+      ]
+    },
+    {
+      "id": "nl-auto",
+      "name": "🇳🇱 荷兰节点",
+      "type": "url-test",
+      "proxies": [],
+      "options": [
+        {
+          "key": "url",
+          "value": "http://www.gstatic.com/generate_204"
+        },
+        {
+          "key": "interval",
+          "value": "600"
+        },
+        {
+          "key": "tolerance",
+          "value": "0"
+        },
+        {
+          "key": "timeout",
+          "value": "5"
+        },
+        {
+          "key": "policy-regex-filter",
+          "region": "NL"
+        }
+      ]
+    },
+    {
+      "id": "hk-stable",
+      "name": "HK-Stable",
+      "type": "select",
+      "proxies": [
+        "REJECT"
+      ],
+      "options": [
+        {
+          "key": "policy-regex-filter",
+          "region": "HK"
+        }
+      ]
+    },
+    {
+      "id": "sg-stable",
+      "name": "SG-Stable",
+      "type": "select",
+      "proxies": [
+        "REJECT"
+      ],
+      "options": [
+        {
+          "key": "policy-regex-filter",
+          "region": "SG"
+        }
+      ]
+    },
+    {
+      "id": "us-stable",
+      "name": "US-Stable",
+      "type": "select",
+      "proxies": [
+        "REJECT"
+      ],
+      "options": [
+        {
+          "key": "policy-regex-filter",
+          "region": "US"
+        }
+      ]
+    }
+  ]
+}

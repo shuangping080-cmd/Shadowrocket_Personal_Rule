@@ -29,19 +29,19 @@ jobs:
           name: shadowrocket-update-candidate
           path: |
             upstream-update.md
-            upstream/sources.lock.json
+            sources/lock.json
             dist/Shadowrocket.conf
       - name: Open draft PR only if a validated change exists
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git diff --quiet -- upstream/sources.lock.json dist/Shadowrocket.conf && exit 0
+          git diff --quiet -- sources/lock.json dist/Shadowrocket.conf && exit 0
           branch="upstream/refresh-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           git switch -c "$branch"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add upstream/sources.lock.json dist/Shadowrocket.conf
+          git add sources/lock.json dist/Shadowrocket.conf
           git commit -m "Propose locked upstream refresh"
           git push -u origin "$branch"
           gh pr create --draft --base main --head "$branch" --title "Review Shadowrocket upstream refresh" --body-file upstream-update.md

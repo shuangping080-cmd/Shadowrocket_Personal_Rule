@@ -1,6 +1,0 @@
-# Compatibility boundary: mainland STUN may expose the mainland public IP.
-# Existing exact business rules and locked Telegram CIDRs precede this section.
-# Do not add broad cloud/CDN ranges. See docs/privacy.md.
-AND,((PROTOCOL,UDP),(DST-PORT,3478),(GEOIP,CN)),DIRECT
-AND,((PROTOCOL,UDP),(DST-PORT,5349),(GEOIP,CN)),DIRECT
-AND,((PROTOCOL,UDP),(DST-PORT,19302-19309),(GEOIP,CN)),DIRECT

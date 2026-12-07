@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "lan",
+      "label": "LAN",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "local",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "in-addr.arpa",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ip6.arpa",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "localhost",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "localhost.weixin.qq.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "10.0.0.0/8",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "172.16.0.0/12",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "192.168.0.0/16",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "127.0.0.0/8",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "169.254.0.0/16",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "100.64.0.0/10",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        },
+        {
+          "type": "IP-CIDR",
+          "value": "119.29.29.98/31",
+          "policy": "DIRECT",
+          "options": [
+            "no-resolve"
+          ]
+        }
+      ]
+    }
+  ]
+}

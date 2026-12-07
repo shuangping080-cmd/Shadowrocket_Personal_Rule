@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "hosts": [
+    {
+      "host": "localhost.weixin.qq.com",
+      "value": "127.0.0.1"
+    },
+    {
+      "host": "*.in-addr.arpa",
+      "value": "server:system"
+    },
+    {
+      "host": "*.ip6.arpa",
+      "value": "server:system"
+    },
+    {
+      "host": "*.local",
+      "value": "server:system"
+    },
+    {
+      "host": "*.apple-cloudkit.com",
+      "value": "server:system"
+    },
+    {
+      "host": "*.cdn-apple.com",
+      "value": "server:system"
+    },
+    {
+      "host": "*.icloud-content.com",
+      "value": "server:system"
+    },
+    {
+      "host": "localhost",
+      "value": "127.0.0.1"
+    }
+  ]
+}

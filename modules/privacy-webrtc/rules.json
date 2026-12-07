@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "privacy-exception",
+      "label": "Privacy-Exception",
+      "rules": [
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "3478"
+            },
+            {
+              "type": "GEOIP",
+              "value": "CN"
+            }
+          ],
+          "policy": "DIRECT"
+        },
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "5349"
+            },
+            {
+              "type": "GEOIP",
+              "value": "CN"
+            }
+          ],
+          "policy": "DIRECT"
+        },
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "19302-19309"
+            },
+            {
+              "type": "GEOIP",
+              "value": "CN"
+            }
+          ],
+          "policy": "DIRECT"
+        }
+      ]
+    },
+    {
+      "id": "privacy-webrtc",
+      "label": "Privacy-WebRTC",
+      "rules": [
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "3478"
+            }
+          ],
+          "policy": "WebRTC-Privacy"
+        },
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "5349"
+            }
+          ],
+          "policy": "WebRTC-Privacy"
+        },
+        {
+          "type": "AND",
+          "conditions": [
+            {
+              "type": "PROTOCOL",
+              "value": "UDP"
+            },
+            {
+              "type": "DST-PORT",
+              "value": "19302-19309"
+            }
+          ],
+          "policy": "WebRTC-Privacy"
+        }
+      ]
+    }
+  ]
+}

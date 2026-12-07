@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "apple-local",
+      "label": "Apple",
+      "rules": [
+        {
+          "type": "DOMAIN",
+          "value": "guzzoni.apple.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask-api.fe.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask-api.icloud.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask-t.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "smoot.apple.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple-relay.apple.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple-relay.cloudflare.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple-relay.fastly-edge.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple-relay.mask.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cp4.cloudflare.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gspe1-ssl.ls.apple.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "push.apple.com",
+          "policy": "🍎 苹果推送"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple.com",
+          "policy": "🍏 苹果服务"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "icloud.com",
+          "policy": "🍏 苹果服务"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "icloud-content.com",
+          "policy": "🍏 苹果服务"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apple-cloudkit.com",
+          "policy": "🍏 苹果服务"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cdn-apple.com",
+          "policy": "🍏 苹果服务"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mzstatic.com",
+          "policy": "🍏 苹果服务"
+        }
+      ]
+    },
+    {
+      "id": "apple-push",
+      "label": "Apple-Push",
+      "source": "Apple-Push"
+    },
+    {
+      "id": "apple-rules",
+      "label": "Apple-Rules",
+      "source": "Apple-Rules"
+    },
+    {
+      "id": "apple-domains",
+      "label": "Apple-Domains",
+      "source": "Apple-Domains"
+    }
+  ]
+}

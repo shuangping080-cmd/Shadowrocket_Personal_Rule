@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "ai-us",
+  "name": "AI services",
+  "description": "海外 AI 服务统一使用美国策略",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
+}

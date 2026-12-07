@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "finance-global",
+      "label": "Finance-Global",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "wise.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "transferwise.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "wise-app.sng.link",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.me",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.biz",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypalobjects.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binance.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binance.info",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancezh.ac",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancezh.in",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancezh.sh",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancezh.top",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bnappweb.blue",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binance.cloud",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binance.me",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancecnt.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "binancefuture.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bnappzh.co",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bnbstatic.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bnbzh.ac",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bntrace.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "saasexch.cc",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "saasexch.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tradingview.com",
+          "policy": "Finance-Global"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "paypal.go.link",
+          "policy": "Finance-Global"
+        }
+      ]
+    }
+  ]
+}

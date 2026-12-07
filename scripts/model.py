@@ -11,23 +11,12 @@ from predicates import (Predicate, split_top, parse_predicate, render, implies, 
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "upstream/sources.yaml"
-LOCK = ROOT / "upstream/sources.lock.json"
+PROFILE = ROOT / "config/profile.json"
+MANIFEST = ROOT / "sources/manifest.json"
+LOCK = ROOT / "sources/lock.json"
 OUTPUT = ROOT / "dist/Shadowrocket.conf"
+MODULES = ROOT / "modules"
 SPECIAL = {"DIRECT", "PROXY", "REJECT", "REJECT-DROP"}
-PLAN = [
-    "LAN", "China-Override", "Overseas-Override", "China", "Apple",
-    "Finance-HK", "Finance-Global", "AI-US", "Social-HK", "@Telegram-IP",
-    "Spotify", "Privacy-Exception", "Privacy-WebRTC", "@China", "Global", "Fallback", "@Apple-Push",
-    "@Apple-Rules", "@Apple-Domains", "Final",
-]
-# Preserve original relative order including GEOIP before legacy Apple supplements.
-REMOTE = {
-    "China": ("DOMAIN-SET", "DIRECT"),
-    "Apple-Push": ("RULE-SET", "🍎 苹果推送"),
-    "Apple-Rules": ("RULE-SET", "🍏 苹果服务"),
-    "Apple-Domains": ("DOMAIN-SET", "🍏 苹果服务"),
-}
 SAFE_GROUP = re.compile(r"^[^\[\],=\r\n]+$")
 GROUP_OPTIONS = {"url", "interval", "tolerance", "timeout", "policy-regex-filter", "policy-select-name"}
 DOMAIN_LABEL = re.compile(r"(?=.{1,63}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?")
@@ -44,6 +33,83 @@ def read_json(path):
 def require(ok, text):
     if not ok:
         raise ValueError(text)
+
+
+def profile_data():
+    data = read_json(PROFILE)
+    require(data.get("schema_version") == 1, "unsupported profile schema")
+    require(data.get("target") == "shadowrocket", "profile target must be shadowrocket")
+    return data
+
+
+def module_catalog(profile=None):
+    profile = profile_data() if profile is None else profile
+    order = profile.get("module_order", [])
+    enabled = profile.get("enabled_modules", [])
+    require(order and len(order) == len(set(order)), "module_order must be non-empty and unique")
+    require(len(enabled) == len(set(enabled)) and set(enabled) <= set(order), "invalid enabled_modules")
+    modules = {}
+    for module_id in order:
+        if module_id in profile.get("_custom_modules", {}):
+            modules[module_id] = profile["_custom_modules"][module_id]
+            continue
+        path = MODULES / module_id / "module.json"
+        require(path.is_file(), f"missing module metadata: {module_id}")
+        meta = read_json(path)
+        require(meta.get("schema_version") == 1 and meta.get("id") == module_id,
+                f"{module_id}: invalid module metadata")
+        groups_file, rules_file = meta.get("proxy_groups_file"), meta.get("rules_file")
+        for filename in (groups_file, rules_file):
+            require(filename is None or (Path(filename).name == filename and filename.endswith(".json")),
+                    f"{module_id}: unsafe module file path")
+        group_data = read_json(path.parent / groups_file) if groups_file else {"schema_version": 1, "groups": []}
+        rule_data = read_json(path.parent / rules_file) if rules_file else {"schema_version": 1, "sections": []}
+        require(group_data.get("schema_version") == 1 and isinstance(group_data.get("groups"), list),
+                f"{module_id}: invalid proxy-groups schema")
+        require(rule_data.get("schema_version") == 1 and isinstance(rule_data.get("sections"), list),
+                f"{module_id}: invalid rules schema")
+        for group in group_data["groups"]:
+            require(all(k in group for k in ("id", "name", "type", "proxies", "options")),
+                    f"{module_id}: malformed proxy group")
+            require(isinstance(group["proxies"], list) and isinstance(group["options"], list),
+                    f"{module_id}: malformed proxy group candidates/options")
+        for section in rule_data["sections"]:
+            require(isinstance(section.get("id"), str) and isinstance(section.get("label"), str),
+                    f"{module_id}: malformed rule section")
+            require(("source" in section) != ("rules" in section),
+                    f"{module_id}/{section.get('id')}: section must contain rules or one source")
+        modules[module_id] = {
+            "meta": meta, "groups": group_data["groups"], "sections": rule_data["sections"]
+        }
+    for module_id in enabled:
+        deps = modules[module_id]["meta"].get("dependencies", [])
+        require(set(deps) <= set(enabled),
+                f"{module_id}: missing dependencies {sorted(set(deps) - set(enabled))}")
+    all_group_ids = [g.get("id") for module in modules.values() for g in module["groups"]]
+    all_section_ids = [s.get("id") for module in modules.values() for s in module["sections"]]
+    require(None not in all_group_ids and len(all_group_ids) == len(set(all_group_ids)),
+            "duplicate/empty proxy group id")
+    require(None not in all_section_ids and len(all_section_ids) == len(set(all_section_ids)),
+            "duplicate/empty rule section id")
+    group_order, rule_order = profile.get("proxy_group_order", []), profile.get("rule_order", [])
+    require(len(group_order) == len(set(group_order)) and set(group_order) == set(all_group_ids),
+            "proxy_group_order must list every group id exactly once")
+    require(len(rule_order) == len(set(rule_order)) and set(rule_order) == set(all_section_ids),
+            "rule_order must list every section id exactly once")
+    remote = profile.get("remote_sources", {})
+    require(isinstance(remote, dict) and "Telegram-IP" in remote
+            and remote["Telegram-IP"].get("type") == "CIDR",
+            "Telegram-IP CIDR source definition is required")
+    for key, row in remote.items():
+        require(row.get("type") in {"DOMAIN-SET", "RULE-SET", "CIDR"}
+                and isinstance(row.get("policy"), str), f"invalid remote source mapping: {key}")
+    return profile, modules
+
+
+_PROFILE = profile_data()
+REMOTE = {key: (row["type"], row["policy"])
+          for key, row in _PROFILE["remote_sources"].items() if row["type"] != "CIDR"}
+PLAN = tuple(_PROFILE["rule_order"])
 
 def hostname(value):
     value = value.rstrip(".").lower().encode("idna").decode("ascii")
@@ -109,15 +175,25 @@ def regexes():
         require("," not in item, "group regex cannot contain an unescaped config delimiter")
     return pattern
 
-def groups():
-    p = regexes()
+def groups(profile=None):
+    profile, modules = module_catalog(profile)
+    enabled = set(profile["enabled_modules"])
+    found = {group["id"]: group for module_id, data in modules.items() if module_id in enabled
+             for group in data["groups"]}
+    filters = regexes()
     rows = []
-    for line in lines(ROOT / "config/ProxyGroup.conf"):
-        if ",policy-regex-filter=@" in line:
-            line, code = line.rsplit(",policy-regex-filter=@", 1)
-            line += ",policy-regex-filter=" + p[code]
-        rows.append(line)
+    for group_id in profile["proxy_group_order"]:
+        if group_id not in found:
+            continue
+        spec = found[group_id]
+        fields = [spec["type"], *spec.get("proxies", [])]
+        for option in spec.get("options", []):
+            key = option["key"]
+            value = filters[option["region"]] if "region" in option else option["value"]
+            fields.append(f"{key}={value}")
+        rows.append(f"{spec['name']} = {','.join(fields)}")
     return rows
+
 
 @dataclass(frozen=True)
 class Rule:
@@ -146,19 +222,95 @@ def predicate(item):
     return parse_predicate(item.kind, item.value, hostname)
 
 
-def routing_rows(lock):
-    for key in PLAN:
-        if not key.startswith("@"):
-            yield key, lines(ROOT / f"rules/{key}.list")
+def _render_condition(item):
+    if item["type"] == "AND":
+        return "AND," + _render_and(item)
+    return f"{item['type']},{item['value']}"
+
+
+def _render_and(item):
+    return "(" + ",".join("(" + _render_condition(child) + ")" for child in item["conditions"]) + ")"
+
+
+def _render_rule_data(item):
+    kind = item["type"]
+    if kind == "FINAL":
+        return f"FINAL,{item['policy']}"
+    if kind == "AND":
+        return f"AND,{_render_and(item)},{item['policy']}"
+    return ",".join([kind, item["value"], item["policy"], *item.get("options", [])])
+
+
+def _module_sections(profile=None):
+    profile, modules = module_catalog(profile)
+    enabled = set(profile["enabled_modules"])
+    sections = {}
+    for module_id, data in modules.items():
+        if module_id in enabled:
+            for section in data["sections"]:
+                sections[section["id"]] = section
+    return profile, sections
+
+
+def section_lines(section_id):
+    _, sections = _module_sections()
+    require(section_id in sections, f"rule section is not enabled: {section_id}")
+    return [_render_rule_data(item) for item in sections[section_id].get("rules", [])]
+
+
+def routing_rows(lock, profile=None):
+    profile, sections = _module_sections(profile)
+    custom_rules = [rule(_render_rule_data(item)) for mid in profile.get("_custom_modules", {})
+                    if mid in sections for item in sections[mid]["rules"]]
+    for section_id in profile["rule_order"]:
+        if section_id not in sections:
             continue
-        key = key[1:]
-        row = lock["sources"][key]
-        if key == "Telegram-IP":
-            yield key, [f"IP-CIDR{'6' if net.version == 6 else ''},{net},Social-HK,no-resolve"
-                        for net in telegram_networks(row["cidrs"])]
+        section = sections[section_id]
+        if "source" in section:
+            source_id = section["source"]
+            row = lock["sources"][source_id]
+            if source_id == "Telegram-IP":
+                policy = profile["remote_sources"][source_id]["policy"]
+                yield section["label"], [
+                    f"IP-CIDR{'6' if net.version == 6 else ''},{net},{policy},no-resolve"
+                    for net in telegram_networks(row["cidrs"])
+                ]
+            else:
+                spec = profile["remote_sources"][source_id]
+                kind, policy = spec["type"], spec["policy"]
+                yield section["label"], [f"{kind},{row['url']},{policy}"]
         else:
-            k, target = REMOTE[key]
-            yield key, [f"{k},{row['url']},{target}"]
+            values = [_render_rule_data(item) for item in section["rules"]]
+            if section_id == "global" and custom_rules:
+                from custom_registry import filter_global
+                values = filter_global(values, custom_rules)
+            yield section["label"], values
+
+
+def general_lines():
+    data = read_json(ROOT / "config/general.json")
+    require(data.get("schema_version") == 1 and isinstance(data.get("settings"), list),
+            "invalid General JSON schema")
+    rows = data["settings"]
+    require(all(isinstance(row.get("key"), str) and isinstance(row.get("value"), str) for row in rows),
+            "General keys and values must be strings")
+    keys = [row["key"].lower() for row in rows]
+    require(len(keys) == len(set(keys)), "duplicate General keys")
+    return [f"{row['key']} = {row['value']}" for row in rows]
+
+
+def host_lines():
+    data = read_json(ROOT / "config/hosts.json")
+    require(data.get("schema_version") == 1 and isinstance(data.get("hosts"), list),
+            "invalid Host JSON schema")
+    rows = data["hosts"]
+    require(all(isinstance(row.get("host"), str) and isinstance(row.get("value"), str) for row in rows),
+            "Host keys and values must be strings")
+    keys = [row["host"] for row in rows]
+    require(len(keys) == len(set(keys)) and not any("_dns-sd" in key for key in keys),
+            "duplicate or private Host data")
+    return [f"{row['host']} = {row['value']}" for row in rows]
+
 
 def asign(line):
     left, sep, right = line.partition("=")
@@ -244,32 +396,37 @@ def validate_rules(rows, allowed, manifest):
                       RuntimeWarning, stacklevel=2)
     return [r for r,_ in previous]
 
-def compile_config(lock=None, update_url=None):
+def compile_config(lock=None, update_url=None, profile_name=None, profile=None):
+    profile, _ = module_catalog(profile)
+    if profile_name is not None:
+        require(profile_name == profile["id"], f"unknown profile: {profile_name}")
     manifest = read_json(MANIFEST)
     lock = validate_lock(read_json(LOCK) if lock is None else lock, manifest)
-    group = groups()
+    group = groups(profile)
     group_names = group_graph(group)
-    general = lines(ROOT / "config/General.conf")
+    general = general_lines()
     general_keys = [asign(line)[0].lower() for line in general]
-    require(len(general_keys)==len(set(general_keys)) and "update-url" not in general_keys, "invalid General keys")
+    require(len(general_keys) == len(set(general_keys)) and "update-url" not in general_keys,
+            "invalid General keys")
     if update_url is not None:
         general.append("update-url = " + stable_url(update_url))
-    host = lines(ROOT / "config/Host.conf")
-    host_keys = [asign(line)[0] for line in host]
-    require(len(host_keys)==len(set(host_keys)) and not any("_dns-sd" in k for k in host_keys), "duplicate or private Host data")
+    host = host_lines()
     for fragment in (general, group, host):
-        require(not any(l.startswith("[") for l in fragment), "section injection is not allowed")
+        require(not any(line.startswith("[") for line in fragment), "section injection is not allowed")
     version = (ROOT / "VERSION").read_text().strip()
-    require(re.fullmatch(r"\d+\.\d+\.\d+",version), "invalid VERSION")
-    rows = list(routing_rows(lock))
+    require(re.fullmatch(r"\d+\.\d+\.\d+", version), "invalid VERSION")
+    rows = list(routing_rows(lock, profile))
     rules = validate_rules(rows, set(group_names) | SPECIAL, manifest)
-    head = [f"# Shadowrocket-Personal-Rules v{version}", "# Generated; edit config/, rules/ and upstream/.",
-            "# Candidate: device privacy/routing acceptance is pending; see docs/verification-v1.2.0.md.",
+    head = [f"# Shadowrocket-Personal-Rules v{version}",
+            "# Generated from JSON modules; edit config/, modules/ and sources/.",
+            "# iPhone profile; preserve first-match rule order.",
             "", "[General]", *general, "", "[Proxy]", "", "[Proxy Group]", *group, "", "[Rule]"]
     for name, values in rows:
-        if values: head.extend(["# " + name, *values, ""])
+        if values:
+            head.extend(["# " + name, *values, ""])
     head.extend(["[Host]", *host, ""])
     return "\n".join(head), rules
+
 
 def match(rules, *, domain=None, ip=None, country=None, remote=None, user_agent=None,
           protocol=None, dst_port=None):

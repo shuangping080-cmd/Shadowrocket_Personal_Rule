@@ -6,7 +6,7 @@ import warnings
 from argparse import Namespace
 from unittest.mock import patch
 
-from model import (MANIFEST, ROOT, OUTPUT, compile_config, covers, group_graph, groups,
+from model import (MANIFEST, LOCK, ROOT, OUTPUT, compile_config, covers, group_graph, groups,
                    match, read_json, regexes, rule, run_cases, validate_rules)
 from predicates import split_top
 from update import cases_and_guards, parse, update
@@ -140,7 +140,7 @@ class PrivacyTests(unittest.TestCase):
 
     def test_remote_conflicts_remain_enforced(self):
         m = read_json(MANIFEST)
-        lock = read_json(ROOT / "upstream/sources.lock.json")
+        lock = read_json(LOCK)
         empty = parse(b".unused.test\n", "domain-set", 1)
         feeds = {row["url"]: empty for key, row in lock["sources"].items() if key != "Telegram-IP"}
         feeds[lock["sources"]["China"]["url"]] = parse(b".office.com\n.microsoftonline.com\n.00cdn.com\n", "domain-set", 1)
@@ -157,7 +157,7 @@ class PrivacyTests(unittest.TestCase):
         self.assertNotIn("stun-response-ip", self.content)
 
     def test_targeted_update_does_not_refresh_other_sources(self):
-        row = read_json(ROOT / "upstream/sources.lock.json")["sources"]["Telegram-IP"]
+        row = read_json(LOCK)["sources"]["Telegram-IP"]
         parsed = parse(("\n".join(row["cidrs"]) + "\n").encode(), "cidr", 5)
         args = Namespace(only=["Telegram-IP"], bootstrap=False, manual=[], summary=None, write=False)
         with patch("update.fetch_candidates", return_value={"Telegram-IP":(row,parsed)}) as fetched, \

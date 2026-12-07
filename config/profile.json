@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "iphone-default",
+  "target": "shadowrocket",
+  "module_order": [
+    "base",
+    "lan",
+    "domestic",
+    "apple",
+    "finance-hk",
+    "finance-global",
+    "ai-us",
+    "social-hk",
+    "spotify",
+    "privacy-webrtc",
+    "global-fallback"
+  ],
+  "enabled_modules": [
+    "base",
+    "lan",
+    "domestic",
+    "apple",
+    "finance-hk",
+    "finance-global",
+    "ai-us",
+    "social-hk",
+    "spotify",
+    "privacy-webrtc",
+    "global-fallback"
+  ],
+  "proxy_group_order": [
+    "main",
+    "hk-auto",
+    "tw-auto",
+    "jp-auto",
+    "us-auto",
+    "apple-special",
+    "apple-services",
+    "apple-push",
+    "sg-auto",
+    "finance-hk",
+    "finance-global",
+    "social-hk",
+    "ai-us",
+    "spotify-v1",
+    "other-auto",
+    "kr-auto",
+    "de-auto",
+    "uk-auto",
+    "nl-auto",
+    "hk-stable",
+    "sg-stable",
+    "us-stable",
+    "webrtc-privacy"
+  ],
+  "rule_order": [
+    "lan",
+    "china-override",
+    "overseas-override",
+    "china-static",
+    "apple-local",
+    "finance-hk",
+    "finance-global",
+    "ai-us",
+    "social-hk",
+    "telegram-ip",
+    "spotify",
+    "privacy-exception",
+    "privacy-webrtc",
+    "china-remote",
+    "global",
+    "geoip-cn",
+    "apple-push",
+    "apple-rules",
+    "apple-domains",
+    "final"
+  ],
+  "remote_sources": {
+    "China": {
+      "type": "DOMAIN-SET",
+      "policy": "DIRECT"
+    },
+    "Apple-Push": {
+      "type": "RULE-SET",
+      "policy": "🍎 苹果推送"
+    },
+    "Apple-Rules": {
+      "type": "RULE-SET",
+      "policy": "🍏 苹果服务"
+    },
+    "Apple-Domains": {
+      "type": "DOMAIN-SET",
+      "policy": "🍏 苹果服务"
+    },
+    "Telegram-IP": {
+      "type": "CIDR",
+      "policy": "Social-HK"
+    }
+  }
+}

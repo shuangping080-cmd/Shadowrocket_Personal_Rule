@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "finance-hk",
+      "label": "Finance-HK",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "za.group",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "group.za.bank",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "zabank.onelink.me",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "hsbc.com.hk",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "octopus.com.hk",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "zainvest.group",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "zajourney.com",
+          "policy": "Finance-HK"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "hsbc.edge.sdk.awswaf.com",
+          "policy": "Finance-HK"
+        }
+      ]
+    }
+  ]
+}

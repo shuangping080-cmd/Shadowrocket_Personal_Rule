@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "apple",
+  "name": "Apple services",
+  "description": "Apple 特殊服务、普通服务及推送分流",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
+}
