@@ -7,7 +7,7 @@
     },
     {
       "key": "skip-proxy",
-      "value": "192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,localhost.weixin.qq.com,*.local,*.in-addr.arpa,*.ip6.arpa,*._dns-sd._udp.*.in-addr.arpa,captive.apple.com,*.icloud-content.com,*.apple-cloudkit.com,*.cdn-apple.com,*.ccb.com,*.abchina.com.cn,*.psbc.com"
+      "value": "192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,localhost.weixin.qq.com,*.local,*.in-addr.arpa,*.ip6.arpa,*._dns-sd._udp.*.in-addr.arpa,captive.apple.com,*.ccb.com,*.abchina.com.cn,*.psbc.com"
     },
     {
       "key": "tun-excluded-routes",

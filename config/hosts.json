@@ -18,18 +18,6 @@
       "value": "server:system"
     },
     {
-      "host": "*.apple-cloudkit.com",
-      "value": "server:system"
-    },
-    {
-      "host": "*.cdn-apple.com",
-      "value": "server:system"
-    },
-    {
-      "host": "*.icloud-content.com",
-      "value": "server:system"
-    },
-    {
       "host": "localhost",
       "value": "127.0.0.1"
     }

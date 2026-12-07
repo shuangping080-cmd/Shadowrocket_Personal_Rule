@@ -2,32 +2,12 @@
   "schema_version": 1,
   "sections": [
     {
-      "id": "apple-local",
-      "label": "Apple",
+      "id": "apple-intelligence",
+      "label": "Apple Intelligence / PCC / Extensions",
       "rules": [
         {
           "type": "DOMAIN",
           "value": "guzzoni.apple.com",
-          "policy": "Apple-Special"
-        },
-        {
-          "type": "DOMAIN",
-          "value": "mask-api.fe.apple-dns.net",
-          "policy": "Apple-Special"
-        },
-        {
-          "type": "DOMAIN",
-          "value": "mask-api.icloud.com",
-          "policy": "Apple-Special"
-        },
-        {
-          "type": "DOMAIN",
-          "value": "mask-t.apple-dns.net",
-          "policy": "Apple-Special"
-        },
-        {
-          "type": "DOMAIN",
-          "value": "mask.apple-dns.net",
           "policy": "Apple-Special"
         },
         {
@@ -77,6 +57,22 @@
         },
         {
           "type": "DOMAIN",
+          "value": "apple-carry-relay.cloudflare.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "probe.icloud.com",
+          "policy": "Apple-Special"
+        }
+      ]
+    },
+    {
+      "id": "apple-siri-ai",
+      "label": "Apple Siri AI",
+      "rules": [
+        {
+          "type": "DOMAIN",
           "value": "seed.siri.apple.com",
           "policy": "Apple-Special"
         },
@@ -94,6 +90,32 @@
           "type": "DOMAIN",
           "value": "api-siri-prod.apple.com",
           "policy": "Apple-Special"
+        }
+      ]
+    },
+    {
+      "id": "apple-private-relay",
+      "label": "Apple Private Relay",
+      "rules": [
+        {
+          "type": "DOMAIN",
+          "value": "mask-api.fe.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask-api.icloud.com",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask-t.apple-dns.net",
+          "policy": "Apple-Special"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mask.apple-dns.net",
+          "policy": "Apple-Special"
         },
         {
           "type": "DOMAIN",
@@ -102,19 +124,31 @@
         },
         {
           "type": "DOMAIN",
-          "value": "apple-carry-relay.cloudflare.com",
-          "policy": "Apple-Special"
+          "value": "mask.icloud.com",
+          "policy": "🍏 苹果服务"
         },
         {
           "type": "DOMAIN",
-          "value": "probe.icloud.com",
-          "policy": "Apple-Special"
-        },
+          "value": "mask-h2.icloud.com",
+          "policy": "🍏 苹果服务"
+        }
+      ]
+    },
+    {
+      "id": "apple-push-local",
+      "label": "Apple Push Local",
+      "rules": [
         {
           "type": "DOMAIN-SUFFIX",
           "value": "push.apple.com",
           "policy": "🍎 苹果推送"
-        },
+        }
+      ]
+    },
+    {
+      "id": "apple-local",
+      "label": "Apple General",
+      "rules": [
         {
           "type": "DOMAIN-SUFFIX",
           "value": "apple.com",

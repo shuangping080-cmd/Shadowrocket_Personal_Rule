@@ -521,5 +521,35 @@
     "domain": "probe.icloud.com",
     "expected": "Apple-Special",
     "module": "apple"
+  },
+  {
+    "domain": "mask.icloud.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "mask-h2.icloud.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "sequoia.cdn-apple.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "test.icloud-content.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "test.apple-cloudkit.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
+  },
+  {
+    "domain": "bag.itunes.apple.com",
+    "expected": "🍏 苹果服务",
+    "module": "apple"
   }
 ]
