@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "finance-hk",
+      "name": "Finance-HK",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "HK-Stable"
+      ],
+      "options": [
+        {
+          "key": "policy-select-name",
+          "value": "DIRECT"
+        }
+      ]
+    }
+  ]
+}

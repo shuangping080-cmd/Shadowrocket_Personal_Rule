@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "privacy-webrtc",
+  "name": "WebRTC privacy",
+  "description": "STUN/WebRTC UDP 端口控制及国内兼容例外",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json"
+}

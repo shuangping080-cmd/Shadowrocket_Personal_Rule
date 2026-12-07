@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "china-override",
+      "label": "China-Override",
+      "rules": [
+        {
+          "type": "DOMAIN",
+          "value": "api.neixin.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "lx0.meituan.com",
+          "policy": "DIRECT"
+        }
+      ]
+    },
+    {
+      "id": "china-static",
+      "label": "China",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xn--fiqs8s",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xn--fiqz9s",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "qq.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "weixin.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "wechat.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "wechatpay.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "qpic.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "qlogo.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gtimg.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gtimg.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tencent.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tencent-cloud.net",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tenpay.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "meituan.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "meituan.net",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sankuai.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dianping.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dpfile.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "neixin.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mobike.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alipay.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alipayobjects.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "taobao.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tmall.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alicdn.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "aliyun.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "aliyuncs.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alimama.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alibaba.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cainiao.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "goofish.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "jd.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "jd.hk",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "360buyimg.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "360buy.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "jingdong.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "baidu.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bdstatic.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bdimg.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "baidubce.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bilibili.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bilivideo.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "hdslb.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "biligame.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "b23.tv",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "douyin.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "douyinpay.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "iesdouyin.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amemv.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "douyinpic.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "douyinvod.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dcdapp.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pinduoduo.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "yangkeduo.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xiaohongshu.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xhscdn.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xhslink.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "rednote.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "rnote.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dewu.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dewumall.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "theduapp.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pupumall.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pupuapi.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "10010.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "10086.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "189.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "abchina.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "icbc.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pingan.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pingan.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "95516.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cup.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "unionpay.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "10jqka.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "10jqka.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "deepseek.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "deepseeksvc.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "doubao.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "zhihuishu.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "eeo.im",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xet.tech",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "chaoxing.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "icve.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "campushoy.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xuetangx.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dingtalk.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ddurl.to",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "voovmeeting.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bosszhipin.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "liepin.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "shenzhentong.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "zuche.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "kugou.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "kgimg.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ucweb.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "oppo.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "heytap.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "vivo.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mi.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xiaomi.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "igpsport.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "xhey.top",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "reqable.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "smarthome-drcn.dbankcdn.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "smarthome.hicloud.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "baidunetdisk.onelink.me",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "eikci.share2dlink.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "api-spe-d.snssdk.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "api-spe-e.snssdk.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "api-spe-l.snssdk.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "api-spe-m.snssdk.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "dl.steam.clngaa.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "dl.steam.ksyna.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "st.dl.bscstorage.net",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "st.dl.eccdnx.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "st.dl.pinyuncloud.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "steamchina.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "wmsjsteam.com",
+          "policy": "DIRECT"
+        }
+      ]
+    }
+  ]
+}

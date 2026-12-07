@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "spotify",
+  "name": "Spotify routing",
+  "description": "Spotify 独立策略组",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json"
+}
