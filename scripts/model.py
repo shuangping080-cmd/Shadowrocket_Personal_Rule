@@ -43,7 +43,7 @@ def profile_data():
 
 
 def module_catalog(profile=None):
-    profile = profile or profile_data()
+    profile = profile_data() if profile is None else profile
     order = profile.get("module_order", [])
     enabled = profile.get("enabled_modules", [])
     require(order and len(order) == len(set(order)), "module_order must be non-empty and unique")

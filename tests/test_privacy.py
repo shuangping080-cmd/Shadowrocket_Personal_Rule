@@ -157,7 +157,7 @@ class PrivacyTests(unittest.TestCase):
         self.assertNotIn("stun-response-ip", self.content)
 
     def test_targeted_update_does_not_refresh_other_sources(self):
-        row = read_json(ROOT / "upstream/sources.lock.json")["sources"]["Telegram-IP"]
+        row = read_json(LOCK)["sources"]["Telegram-IP"]
         parsed = parse(("\n".join(row["cidrs"]) + "\n").encode(), "cidr", 5)
         args = Namespace(only=["Telegram-IP"], bootstrap=False, manual=[], summary=None, write=False)
         with patch("update.fetch_candidates", return_value={"Telegram-IP":(row,parsed)}) as fetched, \
