@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "social-hk",
+      "label": "Social-HK",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "whatsapp.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "whatsapp.net",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "whatsapp.biz",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "wa.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "threads.net",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "threads.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ig.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "facebook.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "facebook.net",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "fbcdn.net",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "fbsbx.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "accounts.meta.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cdn-telegram.org",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "comments.app",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "contest.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "graph.org",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "legra.ph",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "quiz.directory",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "stel.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "t.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tdesktop.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegra.ph",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegram-cdn.org",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegram.dog",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegram.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegram.org",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegram.space",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telegramdownload.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "telesco.pe",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tg.dev",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tx.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dis.gd",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord-activities.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord-attachments-uploads-prd.storage.googleapis.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.co",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.design",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.dev",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.gg",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.gift",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.gifts",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.media",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.new",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.store",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discord.tools",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordactivities.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordapp.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordapp.io",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordapp.net",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordapp.page.link",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordcdn.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordmerch.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordpartygames.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordsays.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordstatus.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "hammerandchisel.ssl.zendesk.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "discordapp.onelink.me",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cdninstagram.com",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "instagr.am",
+          "policy": "Social-HK"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "instagram.com",
+          "policy": "Social-HK"
+        }
+      ]
+    },
+    {
+      "id": "telegram-ip",
+      "label": "Telegram-IP",
+      "source": "Telegram-IP"
+    }
+  ]
+}

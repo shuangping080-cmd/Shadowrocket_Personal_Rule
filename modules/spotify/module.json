@@ -7,5 +7,6 @@
   "dependencies": [
     "base"
   ],
-  "proxy_groups_file": "proxy-groups.json"
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
 }

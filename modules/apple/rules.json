@@ -101,6 +101,21 @@
           "policy": "🍏 苹果服务"
         }
       ]
+    },
+    {
+      "id": "apple-push",
+      "label": "Apple-Push",
+      "source": "Apple-Push"
+    },
+    {
+      "id": "apple-rules",
+      "label": "Apple-Rules",
+      "source": "Apple-Rules"
+    },
+    {
+      "id": "apple-domains",
+      "label": "Apple-Domains",
+      "source": "Apple-Domains"
     }
   ]
 }

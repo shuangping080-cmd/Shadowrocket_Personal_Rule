@@ -622,6 +622,22 @@
           "policy": "DIRECT"
         }
       ]
+    },
+    {
+      "id": "china-remote",
+      "label": "China",
+      "source": "China"
+    },
+    {
+      "id": "geoip-cn",
+      "label": "Fallback",
+      "rules": [
+        {
+          "type": "GEOIP",
+          "value": "CN",
+          "policy": "DIRECT"
+        }
+      ]
     }
   ]
 }
