@@ -3,7 +3,7 @@
   "groups": [
     {
       "id": "apple-special",
-      "name": "Apple-Special",
+      "name": "🧠 苹果智能",
       "type": "select",
       "proxies": [
         "🇺🇸 美国节点",

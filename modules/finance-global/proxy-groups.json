@@ -3,16 +3,16 @@
   "groups": [
     {
       "id": "finance-global",
-      "name": "Finance-Global",
+      "name": "💳 国际金融",
       "type": "select",
       "proxies": [
-        "SG-Stable",
+        "🇸🇬 新加坡 · 稳定",
         "DIRECT"
       ],
       "options": [
         {
           "key": "policy-select-name",
-          "value": "SG-Stable"
+          "value": "🇸🇬 新加坡 · 稳定"
         }
       ]
     }

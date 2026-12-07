@@ -8,62 +8,62 @@
         {
           "type": "DOMAIN",
           "value": "guzzoni.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "smoot.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "apple-relay.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "apple-relay.cloudflare.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "apple-relay.fastly-edge.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "apple-relay.mask.apple-dns.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cp4.cloudflare.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gspe1-ssl.ls.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "gateway.icloud.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "apple-relay.akamaized.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "apple-carry-relay.cloudflare.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "probe.icloud.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         }
       ]
     },
@@ -74,22 +74,22 @@
         {
           "type": "DOMAIN",
           "value": "seed.siri.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "seed-sequoia.siri.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "seed-swallow.siri.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "api-siri-prod.apple.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         }
       ]
     },
@@ -100,27 +100,27 @@
         {
           "type": "DOMAIN",
           "value": "mask-api.fe.apple-dns.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "mask-api.icloud.com",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "mask-t.apple-dns.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "mask.apple-dns.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",
           "value": "mask-api.fe2.apple-dns.net",
-          "policy": "Apple-Special"
+          "policy": "🧠 苹果智能"
         },
         {
           "type": "DOMAIN",

@@ -3,11 +3,11 @@
   "groups": [
     {
       "id": "ai-us",
-      "name": "AI-US",
+      "name": "🤖 AI 服务",
       "type": "select",
       "proxies": [
         "🇺🇸 美国节点",
-        "US-Stable"
+        "🇺🇸 美国 · 稳定"
       ],
       "options": [
         {

@@ -1,109 +1,63 @@
 # Shadowrocket Personal Rules
 
-面向 iPhone 的 Shadowrocket 分流配置：国内直连、海外分流、金融与 AI 独立策略。采用模块化设计，可按需选择业务模块，也可通过 TXT / JSON 模板扩展个人规则。
+轻量、模块化、可拓展的 Shadowrocket 个人分流配置。
 
-## 使用方式
+**国内直连 · 海外分流 · 独立策略 · 按需拓展**
 
-**正式版 v1.2.0：** [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
+## 🎯 适用人群
+
+- 同时使用国内外网络服务的 iPhone 用户。
+- 经常使用 AI、海外社交、银行及交易平台的用户。
+- 希望自定义分流策略、长期维护个人配置的用户。
+
+## 🚀 快速使用
+
+**v1.2.1** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
 
 ```text
 https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf
 ```
 
-1. 在 Shadowrocket 中添加自己的节点或订阅。
-2. 复制上方 URL 添加远程配置，或下载 CONF 后导入。
-3. 选中配置，将全局路由设为「配置」，开启连接。
+1. 添加自己的代理节点或订阅。
+2. 复制配置链接，导入 Shadowrocket。
+3. 全局路由选择「配置」，开启连接。
 
-本项目不提供代理节点或订阅。国际金融使用前，请先在 SG-Stable 中选择可信的新加坡节点。
+## 🌐 分流策略
 
-## 分流需求
+| 服务 | 默认出口 |
+| --- | --- |
+| 🏠 国内服务 | DIRECT |
+| 🤖 ChatGPT / Claude / Gemini | 🇺🇸 美国 |
+| 💬 Telegram / WhatsApp / Discord | 🇭🇰 香港 |
+| 🏦 ZA Bank / HSBC | DIRECT |
+| 💳 Wise / Binance / TradingView | 🇸🇬 新加坡 · 稳定 |
+| 🎵 Spotify | DIRECT |
+| 🧠 Apple Intelligence / Siri AI | 🇺🇸 美国 |
+| 🍏 Apple 普通服务 | DIRECT |
+| 🍎 Apple 推送 | 节点选择 |
+| 🎬 YouTube / Netflix / X 等 | 节点选择 |
+| 🛡️ WebRTC 隐私 | REJECT（指定 STUN UDP 端口） |
 
-| 业务 | 默认出口 | 说明 |
-| --- | --- | --- |
-| 国内及局域网 | DIRECT | 微信、支付宝、美团、国内 AI 等 |
-| 香港金融 | DIRECT | ZA Bank、HSBC，可切换香港稳定节点 |
-| 国际金融 | SG-Stable | Wise、Binance、TradingView 等 |
-| 海外 AI | US | ChatGPT、Claude、Gemini 等 |
-| 海外通讯 | HK | Telegram、WhatsApp、Discord、Instagram 等 |
-| 普通海外 | PROXY | YouTube、X、Reddit、GitHub、Netflix 等 |
-| Spotify | DIRECT | 可独立切换香港节点 |
-| Apple | 独立策略 | 普通服务、特殊服务、推送分别管理 |
-| WebRTC | REJECT | 指定 STUN UDP 端口，保留国内兼容例外 |
+地区节点支持自动测速及手动稳定选择。升级后请重新确认手动策略，尤其是金融稳定节点；地区名称不代表真实出口。Apple 功能须满足官方服务资格。
 
-地区节点支持 HK、TW、JP、US、SG、KR、DE、UK、NL、OTHER；另有香港、新加坡、美国手动稳定节点组。地区按节点名称筛选，不代表真实出口位置。DNS、QUIC 和 WebRTC 设置不保证完全防泄露。
+## 🧩 自定义拓展
 
-## 模块化使用
-
-需要 Git 和 Python 3.10+，无需额外 Python 依赖。
-
-### 1. 下载仓库
+需要 Git 和 Python 3.10+。
 
 ```bash
 git clone https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule.git
 cd Shadowrocket_Personal_Rule
-```
-
-### 2. 选择模块并构建
-
-```bash
 python scripts/build.py --interactive
 ```
 
-选择语言 → 选择业务模块 → 检查上游规则 → 确认构建。
+选择所需模块，生成并导入配置。
 
-方向键移动，空格选中或取消，A 全选，M 最小组合，Enter 确认，Q 退出。
+添加个人规则：将 [TXT 模板](templates/custom-module.txt) 或 [JSON 模板](templates/custom-module.json) 复制到 `custom/`，填写域名、IP、远程规则及对应策略，再运行构建命令。
 
-生成文件：`dist/Shadowrocket-Custom.local.conf`，导入 Shadowrocket 即可。可保存个人 Profile，之后直接使用 `python scripts/build.py --profile my-iphone`（名称替换为实际保存的 Profile）。
+生成文件：`dist/Shadowrocket-Custom.local.conf`
 
-### 3. 添加个人模块（可选）
+---
 
-将 [TXT 模板](templates/custom-module.txt) 或 [JSON 模板](templates/custom-module.json) 复制到 `custom/`，例如 Windows CMD：
+本项目不提供代理节点。请遵守相关服务的使用条件。
 
-```cmd
-copy templates\custom-module.txt custom\Netflix-US.txt
-```
-
-编辑模块名称、出口和规则，例如：
-
-```ini
-[Module]
-name = Netflix-US
-description = Netflix streaming
-enabled = true
-
-[Proxy Group]
-type = select
-policies = US,JP,HK,PROXY,DIRECT,REJECT
-default = US
-
-[Rule]
-netflix.com
-nflxvideo.net
-```
-
-支持域名、IPv4/IPv6、CIDR 和受支持的 GitHub Raw 规则集。再次运行交互式构建，程序会自动识别个人模块，无需修改官方 JSON。
-
-### 4. 常用命令
-
-| 命令 | 用途 |
-| --- | --- |
-| `python scripts/build.py` | 生成默认 CONF |
-| `python scripts/build.py --interactive` | 自定义构建 |
-| `python scripts/build.py --enable Netflix-US` | 启用个人模块 |
-| `python scripts/import_module.py --check` | 检查个人模板 |
-| `python scripts/update.py --all-locked --lang zh` | 检查官方上游锁定规则 |
-| `python scripts/import_module.py --refresh` | 刷新个人远程规则快照 |
-
-## 项目目录
-
-| 目录 | 用途 |
-| --- | --- |
-| config/ | 全局配置、地区及策略索引、构建路由校验 |
-| modules/ | 内置业务模块 |
-| templates/ | 个人模块模板 |
-| custom/ | 用户个人规则 |
-| sources/ | 官方上游来源及锁定版本 |
-| scripts/ | 导入、构建与更新工具 |
-| dist/ | 生成的 CONF |
-
-main 提供完整用户构建工具，开发测试与 CI 保留在 [开发分支](https://github.com/shuangping080-cmd/Shadowrocket_Personal_Rule/tree/refactor/shadowrocket-json-modules)。正式配置与个人配置独立维护；个人模板、Profile 和缓存默认不提交。第三方规则来源及许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+[更新记录](CHANGELOG.md) · [第三方规则来源](THIRD_PARTY_NOTICES.md) · [MIT License](LICENSE)

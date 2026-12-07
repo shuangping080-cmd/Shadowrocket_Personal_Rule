@@ -307,7 +307,7 @@
     },
     {
       "id": "hk-stable",
-      "name": "HK-Stable",
+      "name": "🇭🇰 香港 · 稳定",
       "type": "select",
       "proxies": [
         "REJECT"
@@ -321,7 +321,7 @@
     },
     {
       "id": "sg-stable",
-      "name": "SG-Stable",
+      "name": "🇸🇬 新加坡 · 稳定",
       "type": "select",
       "proxies": [
         "REJECT"
@@ -335,7 +335,7 @@
     },
     {
       "id": "us-stable",
-      "name": "US-Stable",
+      "name": "🇺🇸 美国 · 稳定",
       "type": "select",
       "proxies": [
         "REJECT"

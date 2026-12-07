@@ -3,7 +3,7 @@
   "groups": [
     {
       "id": "spotify-v1",
-      "name": "Spotify-V1",
+      "name": "🎵 Spotify",
       "type": "select",
       "proxies": [
         "DIRECT",

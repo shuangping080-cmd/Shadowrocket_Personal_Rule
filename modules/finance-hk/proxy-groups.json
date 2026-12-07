@@ -3,11 +3,11 @@
   "groups": [
     {
       "id": "finance-hk",
-      "name": "Finance-HK",
+      "name": "🏦 香港金融",
       "type": "select",
       "proxies": [
         "DIRECT",
-        "HK-Stable"
+        "🇭🇰 香港 · 稳定"
       ],
       "options": [
         {

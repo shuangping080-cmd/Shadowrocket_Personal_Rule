@@ -30,28 +30,28 @@
   ],
   "proxy_group_order": [
     "main",
-    "hk-auto",
-    "tw-auto",
-    "jp-auto",
-    "us-auto",
+    "ai-us",
+    "social-hk",
+    "finance-hk",
+    "finance-global",
+    "spotify-v1",
     "apple-special",
     "apple-services",
     "apple-push",
+    "webrtc-privacy",
+    "hk-auto",
     "sg-auto",
-    "finance-hk",
-    "finance-global",
-    "social-hk",
-    "ai-us",
-    "spotify-v1",
-    "other-auto",
+    "us-auto",
+    "jp-auto",
+    "tw-auto",
     "kr-auto",
     "de-auto",
     "uk-auto",
     "nl-auto",
+    "other-auto",
     "hk-stable",
     "sg-stable",
-    "us-stable",
-    "webrtc-privacy"
+    "us-stable"
   ],
   "rule_order": [
     "lan",
@@ -98,7 +98,7 @@
     },
     "Telegram-IP": {
       "type": "CIDR",
-      "policy": "Social-HK"
+      "policy": "💬 海外通讯"
     }
   }
 }

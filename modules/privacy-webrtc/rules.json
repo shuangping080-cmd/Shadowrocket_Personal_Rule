@@ -77,7 +77,7 @@
               "value": "3478"
             }
           ],
-          "policy": "WebRTC-Privacy"
+          "policy": "🛡️ WebRTC 隐私"
         },
         {
           "type": "AND",
@@ -91,7 +91,7 @@
               "value": "5349"
             }
           ],
-          "policy": "WebRTC-Privacy"
+          "policy": "🛡️ WebRTC 隐私"
         },
         {
           "type": "AND",
@@ -105,7 +105,7 @@
               "value": "19302-19309"
             }
           ],
-          "policy": "WebRTC-Privacy"
+          "policy": "🛡️ WebRTC 隐私"
         }
       ]
     }

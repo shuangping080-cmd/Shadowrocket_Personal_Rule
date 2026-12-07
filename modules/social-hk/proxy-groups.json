@@ -3,7 +3,7 @@
   "groups": [
     {
       "id": "social-hk",
-      "name": "Social-HK",
+      "name": "💬 海外通讯",
       "type": "select",
       "proxies": [
         "🇭🇰 香港节点"

@@ -3,7 +3,7 @@
   "groups": [
     {
       "id": "webrtc-privacy",
-      "name": "WebRTC-Privacy",
+      "name": "🛡️ WebRTC 隐私",
       "type": "select",
       "proxies": [
         "REJECT",
