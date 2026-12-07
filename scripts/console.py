@@ -19,7 +19,8 @@ def readable_warnings():
         original = warnings.showwarning
         def display(message, category, filename, lineno, file=None, line=None):
             if category is RuntimeWarning and "partial/unproven logical overlaps" in str(message):
-                status("WARN", str(message))
+                detail = str(message).replace("; ", "\n  ")
+                status("WARN", detail)
             else:
                 original(message, category, filename, lineno, file, line)
         warnings.showwarning = display

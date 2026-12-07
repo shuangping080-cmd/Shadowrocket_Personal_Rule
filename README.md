@@ -111,3 +111,7 @@ python scripts/build.py --profile my-iphone
 ```
 
 交互菜单支持数字切换、A 全选、M 最小组合。Base、LAN、Domestic、Global-Fallback 必选。自定义选择保存在 profiles/*.json（本地忽略），输出为 dist/Shadowrocket-Custom.local.conf，不覆盖正式配置。默认构建及 CI 继续执行完整回归；自定义构建只执行启用模块的离线路由用例，跳过项会明确显示。上游检查和写入需分别确认，仍使用默认配置的严格验证。
+
+### 双语键盘菜单与上游锁对比
+
+交互启动时先选择 English / 简体中文。支持方向键、空格切换、A 全选、M 最小组合、Enter 确认、Q 退出；不支持键盘控制的终端自动使用编号输入。上游阶段比较 lock.json 中全部五个已锁定来源（包括 Apple），而非 Shadowrocket 客户端缓存。逐来源展示数量与变更样例，汇总新增/删除。相同内容不更新 lock；确认后应用同一次已验证的快照，不重新抓取。独立命令：`python scripts/update.py --all-locked --lang zh`。

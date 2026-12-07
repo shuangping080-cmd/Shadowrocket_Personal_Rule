@@ -1,6 +1,7 @@
 """Fetch validated snapshots and create reviewable local changes. Never publishes."""
 import argparse
 from console import heading, status, readable_warnings
+from menu import tr
 import concurrent.futures
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -192,16 +193,22 @@ def update(args):
     old=read_json(LOCK) if LOCK.exists() else {"schema":1,"sources":{}}
     names=[k for k,d in definitions.items() if d["mode"]=="automatic" or
            (d["mode"]=="manual" and (args.bootstrap or k in args.manual))]
+    if getattr(args, "all_locked", False):
+        names = [k for k in old["sources"] if k in definitions and definitions[k]["mode"] != "report-only"]
     if args.only:
         require(not args.bootstrap and not args.manual, "--only cannot combine with bootstrap/manual")
         names = [k for k in names if k in args.only]
     fresh=fetch_candidates(names,definitions)
     new=json.loads(json.dumps(old))
     details=[]
+    lang = getattr(args, "lang", "en")
+    total_added = total_removed = changed = 0
     for name,(row,data) in fresh.items():
         prev=old["sources"].get(name)
         if prev and prev["sha256"]==row["sha256"]:
+            details.extend([f"[OK] {name}", tr(lang,f"  Unchanged content: {row['count']} entries",f"  内容无变化：{row['count']} 条"), "  +0 / -0", ""])
             continue
+        changed += 1
         if prev:
             if definitions[name]["format"]=="cidr":
                 baseline=set(prev["cidrs"])
@@ -222,29 +229,45 @@ def update(args):
             budget=max(7,int(len(baseline)*.25))
             require(len(added)+len(removed)<=budget,
                     f"{name}: large change (+{len(added)}/-{len(removed)}), inspect manually")
-            details.append(f"- {name}: {prev['count']} → {row['count']} (+{len(added)} / -{len(removed)})")
-            details.extend(f"  - {prefix} {x}" for prefix,vals in [("+",added),("-",removed)] for x in sorted(vals)[:24])
+            total_added += len(added)
+            total_removed += len(removed)
+            details.extend([f"[UPDATE] {name}",f"  {prev['count']} -> {row['count']}",tr(lang,f"  Added: {len(added)}",f"  新增：{len(added)}"),tr(lang,f"  Removed: {len(removed)}",f"  删除：{len(removed)}")])
+            if "commit" in row: details.append(f"  Commit: {prev.get('commit','')[:12]} -> {row['commit'][:12]}")
+            for prefix, vals in [("+",added),("-",removed)]:
+                details.extend(f"    {prefix} {x}" for x in sorted(vals)[:24])
+                if len(vals)>24: details.append(tr(lang,f"    ... {len(vals)-24} more",f"    ... 另有 {len(vals)-24} 条"))
+            details.append("")
         else:
-            details.append(f"- {name}: initialized {row['count']} entries")
+            total_added += row["count"]
+            details.extend([f"[UPDATE] {name}",tr(lang,f"  Initialized: {row['count']}",f"  初始化：{row['count']} 条"),""])
         row["verified_date"]=datetime.now(timezone.utc).date().isoformat()
         new["sources"][name]=row
     compatible={n:data for n,(row,data) in fresh.items()
                 if n in REMOTE and row["sha256"]==new["sources"][n]["sha256"]}
     count=cases_and_guards(new,definitions,compatible)
     cfg,_=compile_config(lock=new)
-    message="\n".join(details) or "- No changed upstream data."
+    details.extend([tr(lang,"Summary","汇总"),tr(lang,f"  Sources checked: {len(fresh)}",f"  检查来源：{len(fresh)}"),tr(lang,f"  Changed sources: {changed}",f"  更新来源：{changed}"),tr(lang,f"  Added entries: {total_added}",f"  新增条目：{total_added}"),tr(lang,f"  Removed entries: {total_removed}",f"  删除条目：{total_removed}"),tr(lang,f"  Total changed entries: {total_added+total_removed}",f"  变动条目合计：{total_added+total_removed}")])
+    message="\n".join(details)
     if args.summary:
         args.summary.write_text("# Shadowrocket upstream proposal\n\n"+message+
                                 f"\n\n{count} routing cases passed.\n",encoding="utf-8")
     print(message)
-    print(f"{count} routing cases passed with pinned remote inputs.")
-    if args.write or args.bootstrap:
+    print(tr(lang,f"{count} routing cases passed with pinned remote inputs.",f"锁定上游路由验证：{count} 项通过。"))
+    confirmed = False
+    if getattr(args,"confirm",False) and changed:
+        confirmed = input(tr(lang,"Apply this exact reviewed snapshot? [y/N] ","应用本次已审查的锁定快照？[y/N] ")).strip().lower() in {"y","yes"}
+    if (args.write or args.bootstrap or confirmed) and (changed or args.bootstrap):
         write_atomic(LOCK,(json.dumps(new,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode())
         write_atomic(OUTPUT,cfg.encode())
-        print("Updated source lock and dist together after validation. Review Git diff before release.")
+        print(tr(lang,"Updated source lock and dist together after validation.","已更新 lock.json 和默认配置，请检查 Git diff。"))
+    elif not changed:
+        print(tr(lang,"No changed upstream data. Lock unchanged.","上游内容无变化，lock.json 保持不变。"))
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--lang",choices=["en","zh"],default="en")
+    p.add_argument("--all-locked",action="store_true",help="compare all locked sources including manual Apple sources")
+    p.add_argument("--confirm",action="store_true",help="ask before applying the exact verified snapshot")
     p.add_argument("--write",action="store_true",help="write verified proposal to this checkout")
     p.add_argument("--summary",type=Path)
     p.add_argument("--bootstrap",action="store_true",help="initialize missing lock")
@@ -254,9 +277,11 @@ def main():
                    help="review only a selected automatic source; default remains all automatic sources")
     a=p.parse_args()
     require(not (a.only and a.report_only), "--only cannot combine with --report-only")
+    require(not (a.all_locked and (a.only or a.manual or a.report_only or a.bootstrap)), "--all-locked cannot combine with source selectors")
+    require(not (a.confirm and (a.write or a.bootstrap or a.report_only)), "--confirm cannot combine with write/bootstrap/report-only")
     if a.bootstrap: require(not LOCK.exists(),"bootstrap cannot replace an existing lock")
-    heading('Shadowrocket / Upstream sources')
-    status('INFO', 'Apply mode' if a.write else 'Review mode; no lock changes')
+    heading(tr(a.lang,'Shadowrocket / Upstream lock comparison','Shadowrocket / 上游锁定版本对比'))
+    status('INFO', tr(a.lang,'Apply mode' if a.write else 'Review mode (no writes without consent)','写入模式' if a.write else '审查模式（未经确认不写入）'))
     with readable_warnings():
         if a.report_only: report_candidates(read_json(MANIFEST)["sources"])
         else: update(a)
