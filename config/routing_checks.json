@@ -551,5 +551,55 @@
     "domain": "bag.itunes.apple.com",
     "expected": "🍏 苹果服务",
     "module": "apple"
+  },
+  {
+    "domain": "www.paypal.com",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "www.paypal.cn",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "www.paypal.com.cn",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "www.paypalobjects.com",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "paypal.me",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "paypal.biz",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "paypal.go.link",
+    "expected": "DIRECT",
+    "module": "finance-global"
+  },
+  {
+    "domain": "accounts.google.com",
+    "expected": "🚀 节点选择",
+    "module": "global-fallback"
+  },
+  {
+    "domain": "oauth2.googleapis.com",
+    "expected": "🚀 节点选择",
+    "module": "global-fallback"
+  },
+  {
+    "domain": "mail.google.com",
+    "expected": "🚀 节点选择",
+    "module": "global-fallback"
   }
 ]
