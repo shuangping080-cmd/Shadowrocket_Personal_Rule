@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- PayPal 核心域名及现有 PayPal 关联规则改为 DIRECT，补充 paypal.cn 与 paypal.com.cn；Google 认证及其他金融服务策略保持不变。
+
 ## v1.2.1 — 2026-12-08
 
 - 以维护者实机功能测试通过的 Apple V5 为交付基线。
