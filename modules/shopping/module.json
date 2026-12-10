@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "shopping",
+  "name": "Overseas shopping",
+  "description": "海外购物独立分流（Amazon、eBay、Nike、Gymshark）",
+  "enabled_by_default": true,
+  "dependencies": [
+    "base"
+  ],
+  "proxy_groups_file": "proxy-groups.json",
+  "rules_file": "rules.json"
+}
