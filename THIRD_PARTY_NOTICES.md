@@ -12,3 +12,7 @@
 ## 来源核查状态
 
 历史静态规则仍未完成逐项授权核查。LICENSE 仅覆盖原创自动化代码，不重新许可第三方规则。完整第三方列表继续使用固定版本远程引用，没有全文镜像。此段根据本文件原有来源表与 LICENSE 范围重写，替代 v1.1.0 的问号乱码。
+
+## 海外购物模块参考
+
+商城域名及品牌专属资源参考 [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)、[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 及各品牌官方商城。采用精选域名，不镜像完整第三方列表；尚未完成逐项许可与实机覆盖核查。
