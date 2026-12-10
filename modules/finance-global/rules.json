@@ -7,6 +7,41 @@
       "rules": [
         {
           "type": "DOMAIN-SUFFIX",
+          "value": "paypal.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.me",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.biz",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypalobjects.com",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "paypal.go.link",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "paypal.com.cn",
+          "policy": "DIRECT"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
           "value": "wise.com",
           "policy": "💳 国际金融"
         },
@@ -18,26 +53,6 @@
         {
           "type": "DOMAIN",
           "value": "wise-app.sng.link",
-          "policy": "💳 国际金融"
-        },
-        {
-          "type": "DOMAIN-SUFFIX",
-          "value": "paypal.com",
-          "policy": "💳 国际金融"
-        },
-        {
-          "type": "DOMAIN-SUFFIX",
-          "value": "paypal.me",
-          "policy": "💳 国际金融"
-        },
-        {
-          "type": "DOMAIN-SUFFIX",
-          "value": "paypal.biz",
-          "policy": "💳 国际金融"
-        },
-        {
-          "type": "DOMAIN-SUFFIX",
-          "value": "paypalobjects.com",
           "policy": "💳 国际金融"
         },
         {
@@ -128,11 +143,6 @@
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tradingview.com",
-          "policy": "💳 国际金融"
-        },
-        {
-          "type": "DOMAIN",
-          "value": "paypal.go.link",
           "policy": "💳 国际金融"
         }
       ]
