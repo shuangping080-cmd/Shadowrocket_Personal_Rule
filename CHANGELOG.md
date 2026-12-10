@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增 shopping 可选模块，默认启用，覆盖 Amazon、eBay、Nike、Gymshark 的 56 条精选域名；购物策略默认 DIRECT，复用已有地区组。国内 .cn 规则继续优先直连，不引入共享 CDN 或 IP 网段。
+
 - PayPal 核心域名及现有 PayPal 关联规则改为 DIRECT，补充 paypal.cn 与 paypal.com.cn；Google 认证及其他金融服务策略保持不变。
 
 ## v1.2.1 — 2026-12-08
