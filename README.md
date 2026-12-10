@@ -30,6 +30,7 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | 🤖 ChatGPT / Claude / Gemini | 🇺🇸 美国 |
 | 💬 Telegram / WhatsApp / Discord | 🇭🇰 香港 |
 | 🏦 ZA Bank / HSBC | DIRECT |
+| 💰 PayPal CN | DIRECT |
 | 💳 Wise / Binance / TradingView | 🇸🇬 新加坡 · 稳定 |
 | 🎵 Spotify | DIRECT |
 | 🧠 Apple Intelligence / Siri AI | 🇺🇸 美国 |
