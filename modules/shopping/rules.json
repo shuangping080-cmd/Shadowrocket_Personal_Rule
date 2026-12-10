@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "shopping",
+      "label": "Shopping",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.ca",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com.mx",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.co.uk",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.de",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.fr",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.it",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.es",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.nl",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.se",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.pl",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com.be",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.ie",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com.tr",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.co.jp",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.sg",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.in",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com.au",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.ae",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.sa",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.eg",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.co.za",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "amazon.com.br",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "media-amazon.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ssl-images-amazon.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.ca",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.co.uk",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.de",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.fr",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.it",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.es",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.at",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.be",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.ch",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.ie",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.nl",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.pl",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.com.au",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.com.hk",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.com.sg",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.co.jp",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.com.my",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebay.ph",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebayimg.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ebaystatic.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nike.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nike.com.hk",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nike.com.br",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nikestore.com.au",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nikecdn.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nikecloud.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "static-nike.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "swoo.sh",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "swoosh.com",
+          "policy": "🛍️ 海外购物"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gymshark.com",
+          "policy": "🛍️ 海外购物"
+        }
+      ]
+    }
+  ]
+}
