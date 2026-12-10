@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "shopping",
+      "name": "🛍️ 海外购物",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🇭🇰 香港 · 稳定",
+        "🇺🇸 美国 · 稳定",
+        "🇸🇬 新加坡 · 稳定",
+        "🇯🇵 日本节点",
+        "🇬🇧 英国节点",
+        "🚀 节点选择"
+      ],
+      "options": [
+        {
+          "key": "policy-select-name",
+          "value": "DIRECT"
+        }
+      ]
+    }
+  ]
+}
