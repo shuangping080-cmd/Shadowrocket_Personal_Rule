@@ -601,5 +601,360 @@
     "domain": "mail.google.com",
     "expected": "🚀 节点选择",
     "module": "global-fallback"
+  },
+  {
+    "domain": "amazon.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.ca",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.com.mx",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.co.uk",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.de",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.fr",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.it",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.es",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.nl",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.se",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.pl",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.com.be",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.ie",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.com.tr",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.co.jp",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.sg",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.in",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.com.au",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.ae",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.sa",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.eg",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.co.za",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.com.br",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "media-amazon.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ssl-images-amazon.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.ca",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.co.uk",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.de",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.fr",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.it",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.es",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.at",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.be",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.ch",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.ie",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.nl",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.pl",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.com.au",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.com.hk",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.com.sg",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.co.jp",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.com.my",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebay.ph",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebayimg.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "ebaystatic.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nike.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nike.com.hk",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nike.com.br",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nikestore.com.au",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nikecdn.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "nikecloud.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "static-nike.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "swoo.sh",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "swoosh.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "gymshark.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "amazon.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "amazonaws.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "amazonaws.com.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "ebay.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "ebay.com.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "ebayimg.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "ebaystatic.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "nike.com.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "nikeinc.com.cn",
+    "expected": "DIRECT",
+    "module": "domestic"
+  },
+  {
+    "domain": "api.amazon.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "m.media-amazon.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "signin.ebay.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "api.ebay.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "uk.gymshark.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
+  },
+  {
+    "domain": "www.nike.com",
+    "expected": "🛍️ 海外购物",
+    "module": "shopping"
   }
 ]
