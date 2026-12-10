@@ -32,6 +32,7 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | 🏦 ZA Bank / HSBC | DIRECT |
 | 💰 PayPal CN | DIRECT |
 | 💳 Wise / Binance / TradingView | 🇸🇬 新加坡 · 稳定 |
+| 🛍️ Amazon / eBay / Nike / Gymshark | DIRECT · 可手动选择地区 |
 | 🎵 Spotify | DIRECT |
 | 🧠 Apple Intelligence / Siri AI | 🇺🇸 美国 |
 | 🍏 Apple 普通服务 | DIRECT |
