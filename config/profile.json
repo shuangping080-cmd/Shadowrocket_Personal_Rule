@@ -32,6 +32,8 @@
   ],
   "proxy_group_order": [
     "main",
+    "global-auto",
+    "global-manual",
     "ai-us",
     "social-hk",
     "finance-hk",
@@ -41,20 +43,13 @@
     "apple-special",
     "apple-services",
     "apple-push",
-    "webrtc-privacy",
     "hk-auto",
-    "sg-auto",
-    "us-auto",
-    "jp-auto",
-    "tw-auto",
-    "kr-auto",
-    "de-auto",
-    "uk-auto",
-    "nl-auto",
-    "other-auto",
     "hk-stable",
+    "us-auto",
+    "us-stable",
+    "sg-auto",
     "sg-stable",
-    "us-stable"
+    "jp-auto"
   ],
   "rule_order": [
     "lan",
@@ -90,19 +85,19 @@
     },
     "Apple-Push": {
       "type": "RULE-SET",
-      "policy": "🍎 苹果推送"
+      "policy": "🍎 APPLE-PUSH"
     },
     "Apple-Rules": {
       "type": "RULE-SET",
-      "policy": "🍏 苹果服务"
+      "policy": "🍏 APPLE-SERVICE"
     },
     "Apple-Domains": {
       "type": "DOMAIN-SET",
-      "policy": "🍏 苹果服务"
+      "policy": "🍏 APPLE-SERVICE"
     },
     "Telegram-IP": {
       "type": "CIDR",
-      "policy": "💬 海外通讯"
+      "policy": "💬 SOCIAL"
     }
   }
 }

@@ -12,8 +12,9 @@ enabled = true
 # type: select（当前仅支持手动选择）
 type = select
 # 可选策略：PROXY,DIRECT,REJECT
-# 地区：HK,TW,JP,US,SG,KR,DE,UK,NL,OTHER
-# 稳定节点：HK-STABLE,SG-STABLE,US-STABLE
+# 地区：HK,JP,US,SG
+# 全球：GLOBAL-AUTO,GLOBAL-MANUAL
+# 手动节点：HK-MANUAL,SG-MANUAL,US-MANUAL（兼容旧 STABLE 别名）
 policies = US,HK,JP,SG,PROXY,DIRECT,REJECT
 # default 必须在 policies 中
 default = US

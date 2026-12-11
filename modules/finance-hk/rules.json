@@ -8,42 +8,42 @@
         {
           "type": "DOMAIN-SUFFIX",
           "value": "za.group",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "group.za.bank",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN",
           "value": "zabank.onelink.me",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "hsbc.com.hk",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "octopus.com.hk",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "zainvest.group",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "zajourney.com",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         },
         {
           "type": "DOMAIN",
           "value": "hsbc.edge.sdk.awswaf.com",
-          "policy": "🏦 香港金融"
+          "policy": "🏦 HK-FINANCE"
         }
       ]
     }

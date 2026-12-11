@@ -169,6 +169,10 @@ def regexes():
     result = {k: "(?i)^(?!.*(?:" + "|".join(v for key,v in pattern.items() if key != k)
               + ")).*" + v for k,v in pattern.items()}
     result["OTHER"] = "(?i)^(?!.*(?:" + "|".join(pattern.values()) + r")).*$"
+    # Filter informational subscription entries in dynamic groups.
+    notice = r"(?:剩余流量|流量剩余|距离下次重置|套餐到期|到期时间|订阅到期|官网[：:]|官方网址|remaining traffic|traffic left|expire date|expiration date|subscription expires)"
+    result = {k: v.replace("(?i)^", "(?i)^(?!.*" + notice + ")", 1) for k, v in result.items()}
+    result["GLOBAL"] = "(?i)^(?!.*" + notice + ").*$"
     pattern = result
     for item in pattern.values():
         re.compile(item)

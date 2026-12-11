@@ -3,11 +3,11 @@
   "groups": [
     {
       "id": "apple-special",
-      "name": "🧠 苹果智能",
+      "name": "🧠 APPLE-AI",
       "type": "select",
       "proxies": [
-        "🇺🇸 美国节点",
-        "🚀 节点选择",
+        "🇺🇸 US-AUTO",
+        "🚀 PROXY",
         "PROXY",
         "DIRECT",
         "REJECT"
@@ -15,17 +15,17 @@
       "options": [
         {
           "key": "policy-select-name",
-          "value": "🇺🇸 美国节点"
+          "value": "🇺🇸 US-AUTO"
         }
       ]
     },
     {
       "id": "apple-services",
-      "name": "🍏 苹果服务",
+      "name": "🍏 APPLE-SERVICE",
       "type": "select",
       "proxies": [
         "DIRECT",
-        "🚀 节点选择",
+        "🚀 PROXY",
         "PROXY",
         "REJECT"
       ],
@@ -33,10 +33,10 @@
     },
     {
       "id": "apple-push",
-      "name": "🍎 苹果推送",
+      "name": "🍎 APPLE-PUSH",
       "type": "select",
       "proxies": [
-        "🚀 节点选择",
+        "🚀 PROXY",
         "PROXY",
         "DIRECT",
         "REJECT"

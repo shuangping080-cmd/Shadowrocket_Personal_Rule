@@ -3,15 +3,16 @@
   "groups": [
     {
       "id": "social-hk",
-      "name": "💬 海外通讯",
+      "name": "💬 SOCIAL",
       "type": "select",
       "proxies": [
-        "🇭🇰 香港节点"
+        "🇭🇰 HK-AUTO",
+        "🇭🇰 HK-MANUAL"
       ],
       "options": [
         {
           "key": "policy-select-name",
-          "value": "🇭🇰 香港节点"
+          "value": "🇭🇰 HK-AUTO"
         }
       ]
     }

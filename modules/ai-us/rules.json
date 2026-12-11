@@ -8,637 +8,637 @@
         {
           "type": "DOMAIN-SUFFIX",
           "value": "openai.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "chatgpt.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "chat.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "oaistatic.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "oaiusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "sora.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "chatgpt.livekit.cloud",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openai-api.arkoselabs.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openaiapi-site.azureedge.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openaicomproductionae4b.blob.core.windows.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "production-openaicom-storage.azureedge.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openaicom.imgix.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "openaiassets.blob.core.windows.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "chat.openai.com.cdn.cloudflare.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "api.openai.org",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "anthropic.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claude.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claude.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "clau.de",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claudeusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claudemcpclient.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claudemcpcontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "claudepages.dev",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "anthropic.auth0.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "anthropic.com.cdn.cloudflare.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "servd-anthropic-website.b-cdn.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gemini.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gemini.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "generativeai.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "deepmind.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "deepmind.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "notebooklm.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "notebooklm.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "antigravity.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "antigravity-unleash.goog",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "ai.google.dev",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "aistudio.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "makersuite.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "bard.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "gemini.gstatic.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "generativelanguage.googleapis.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "aiplatform.googleapis.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "proactivebackend-pa.googleapis.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "alkalimakersuite-pa.clients6.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "alkalicore-pa.clients6.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "geminiweb-pa.clients.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "jules.google.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "cloudcode-pa.googleapis.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "githubcopilot.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ai.azure.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilot.microsoft.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "sydney.bing.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilot-proxy.githubusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilot-telemetry-service.githubusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilot-telemetry.githubusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilot-workspace.githubnext.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "copilotprodattachments.blob.core.windows.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "production-copilot-host-westus.webpubsub.azure.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grok.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "x.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "grok.onelink.me",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "perplexity.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "perplexity.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "pplx.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "poe.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "poecdn.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "openrouter.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "mistral.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cohere.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cohere.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "huggingface.co",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "hf.co",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "hf.space",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "groq.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cerebras.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "together.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "together.xyz",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "replicate.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "phind.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "character.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "meta.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "llama.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "llamameta.net",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN",
           "value": "pplx-res.cloudinary.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cursor.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cursor.sh",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cursorapi.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cursor-cdn.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cursorvm.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "windsurf.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "codeium.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "devin.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "zed.dev",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "midjourney.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ideogram.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "leonardo.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "runwayml.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "luma.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "lumalabs.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "suno.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "suno.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "udio.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "elevenlabs.io",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "elevenlabs.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "pika.art",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "manus.im",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "manuscdn.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "dify.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "dola.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ciciai.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grok.x.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grokusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grokbot.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grokcli.io",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "grokipedia.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "copilot.cloud.microsoft",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "copilot.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "flow.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gemma.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "jetbrains.ai",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "jules.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "opal.google",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "stitch.withgoogle.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "metaaiusercontent.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "metaaivm.com",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "openai.org",
-          "policy": "🤖 AI 服务"
+          "policy": "🤖 AI"
         }
       ]
     }

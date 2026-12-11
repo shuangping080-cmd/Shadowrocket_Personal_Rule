@@ -13,197 +13,197 @@
         {
           "type": "DOMAIN-SUFFIX",
           "value": "x.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "twitter.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "twimg.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "t.co",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "youtube.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "youtu.be",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "googlevideo.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ytimg.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "reddit.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "redd.it",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "redditmedia.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "redditstatic.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ycombinator.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "hackernews.cloud",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "linkedin.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "licdn.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "linkedinmobileapp.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tiktok.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tiktokv.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tiktokcdn.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tiktokcdn-us.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tiktok.me",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "github.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "githubusercontent.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "githubassets.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "github.io",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "google.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "googleapis.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "googleusercontent.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gstatic.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "gmail.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "microsoft.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "microsoftonline.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "live.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "office.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "steamcommunity.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "steampowered.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "steamstatic.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "strava.com",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         }
       ]
     },
@@ -213,7 +213,7 @@
       "rules": [
         {
           "type": "FINAL",
-          "policy": "🚀 节点选择"
+          "policy": "🚀 PROXY"
         }
       ]
     }

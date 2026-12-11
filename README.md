@@ -12,7 +12,7 @@
 
 ## 🚀 快速使用
 
-**v1.2.1** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
+**v1.3.0** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
 
 ```text
 https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf
@@ -31,16 +31,16 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | 💬 Telegram / WhatsApp / Discord | 🇭🇰 香港 |
 | 🏦 ZA Bank / HSBC | DIRECT |
 | 💰 PayPal CN | DIRECT |
-| 💳 Wise / Binance / TradingView | 🇸🇬 新加坡 · 稳定 |
+| 💳 Wise / Binance / TradingView | 🇸🇬 SG-MANUAL |
 | 🛍️ Amazon / eBay / Nike / Gymshark | DIRECT · 可手动选择地区 |
 | 🎵 Spotify | DIRECT |
 | 🧠 Apple Intelligence / Siri AI | 🇺🇸 美国 |
 | 🍏 Apple 普通服务 | DIRECT |
-| 🍎 Apple 推送 | 节点选择 |
-| 🎬 YouTube / Netflix / X 等 | 节点选择 |
+| 🍎 Apple 推送 | PROXY |
+| 🎬 YouTube / Netflix / X 等 | PROXY |
 | 🛡️ WebRTC 隐私 | REJECT（指定 STUN UDP 端口） |
 
-地区节点支持自动测速及手动稳定选择。升级后请重新确认手动策略，尤其是金融稳定节点；地区名称不代表真实出口。Apple 功能须满足官方服务资格。
+19 个策略组：PROXY → 全球自动/手动 → 业务 → HK / US / SG / JP。其他地区在 GLOBAL-MANUAL 中选择。购物及 Apple 专项保留，WebRTC 指定端口固定 REJECT，不再单列策略组。升级后请重新确认手动策略，尤其是金融稳定节点（手动组初始 REJECT）；地区名称不代表真实出口。为保持固定节点，请关闭客户端全局的低延迟自动切换选项。旧自定义模块如引用 TW / KR / DE / UK / NL / OTHER，请改用 GLOBAL-AUTO 或 GLOBAL-MANUAL。Apple 功能须满足官方服务资格。
 
 ## 🧩 自定义拓展
 

@@ -1,21 +1,4 @@
 {
   "schema_version": 1,
-  "groups": [
-    {
-      "id": "webrtc-privacy",
-      "name": "🛡️ WebRTC 隐私",
-      "type": "select",
-      "proxies": [
-        "REJECT",
-        "🚀 节点选择",
-        "DIRECT"
-      ],
-      "options": [
-        {
-          "key": "policy-select-name",
-          "value": "REJECT"
-        }
-      ]
-    }
-  ]
+  "groups": []
 }

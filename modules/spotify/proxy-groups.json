@@ -3,11 +3,14 @@
   "groups": [
     {
       "id": "spotify-v1",
-      "name": "🎵 Spotify",
+      "name": "🎵 SPOTIFY",
       "type": "select",
       "proxies": [
         "DIRECT",
-        "🇭🇰 香港节点"
+        "🇭🇰 HK-AUTO",
+        "🇯🇵 JP-AUTO",
+        "🇺🇸 US-AUTO",
+        "🚀 PROXY"
       ],
       "options": [
         {

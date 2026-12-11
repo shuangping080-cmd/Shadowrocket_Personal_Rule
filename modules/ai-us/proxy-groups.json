@@ -3,16 +3,16 @@
   "groups": [
     {
       "id": "ai-us",
-      "name": "🤖 AI 服务",
+      "name": "🤖 AI",
       "type": "select",
       "proxies": [
-        "🇺🇸 美国节点",
-        "🇺🇸 美国 · 稳定"
+        "🇺🇸 US-AUTO",
+        "🇺🇸 US-MANUAL"
       ],
       "options": [
         {
           "key": "policy-select-name",
-          "value": "🇺🇸 美国节点"
+          "value": "🇺🇸 US-AUTO"
         }
       ]
     }

@@ -8,302 +8,302 @@
         {
           "type": "DOMAIN-SUFFIX",
           "value": "whatsapp.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "whatsapp.net",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "whatsapp.biz",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "wa.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "threads.net",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "threads.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "ig.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "facebook.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "facebook.net",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "fbcdn.net",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "fbsbx.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN",
           "value": "accounts.meta.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cdn-telegram.org",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "comments.app",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "contest.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "graph.org",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "legra.ph",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "quiz.directory",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "stel.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "t.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tdesktop.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegra.ph",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegram-cdn.org",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegram.dog",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegram.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegram.org",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegram.space",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telegramdownload.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "telesco.pe",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tg.dev",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "tx.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "dis.gd",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord-activities.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord-attachments-uploads-prd.storage.googleapis.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.co",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.design",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.dev",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.gg",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.gift",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.gifts",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.media",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.new",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.store",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discord.tools",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordactivities.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordapp.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordapp.io",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordapp.net",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordapp.page.link",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordcdn.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordmerch.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordpartygames.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordsays.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordstatus.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "hammerandchisel.ssl.zendesk.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "discordapp.onelink.me",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "cdninstagram.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "instagr.am",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         },
         {
           "type": "DOMAIN-SUFFIX",
           "value": "instagram.com",
-          "policy": "💬 海外通讯"
+          "policy": "💬 SOCIAL"
         }
       ]
     },

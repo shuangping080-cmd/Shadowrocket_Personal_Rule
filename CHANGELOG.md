@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## v1.3.0 — 2026-12-11
+
+- 24 → 19 个策略组：全球自动与手动、HK / US / SG / JP，统一命名和排序。
+- 保留购物及 Apple 专项；WebRTC 指定端口固定 REJECT，保留国内例外。
+- 过滤订阅提示节点，保留地区正则库与旧 STABLE 别名；其他地区通过全球组选择。
+- General / DNS 与规则顺序保持不变；升级后重新选择手动节点。
+
 
 - 新增 shopping 可选模块，默认启用，覆盖 Amazon、eBay、Nike、Gymshark 的 56 条精选域名；购物策略默认 DIRECT，复用已有地区组。国内 .cn 规则继续优先直连，不引入共享 CDN 或 IP 网段。
 

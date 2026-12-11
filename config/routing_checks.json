@@ -61,122 +61,122 @@
   },
   {
     "domain": "www.hsbc.com.hk",
-    "expected": "🏦 香港金融",
+    "expected": "🏦 HK-FINANCE",
     "module": "finance-hk"
   },
   {
     "domain": "bankappgw.za.group",
-    "expected": "🏦 香港金融",
+    "expected": "🏦 HK-FINANCE",
     "module": "finance-hk"
   },
   {
     "domain": "api.binance.com",
-    "expected": "💳 国际金融",
+    "expected": "💳 GLOBAL-FINANCE",
     "module": "finance-global"
   },
   {
     "domain": "wise.com",
-    "expected": "💳 国际金融",
+    "expected": "💳 GLOBAL-FINANCE",
     "module": "finance-global"
   },
   {
     "domain": "web.whatsapp.com",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "telegram.org",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "discord.com",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "chatgpt.com",
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
     "domain": "claude.ai",
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
     "domain": "gemini.google.com",
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
     "domain": "generativelanguage.googleapis.com",
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
     "domain": "grok.x.com",
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
     "domain": "api.spotify.com",
-    "expected": "🎵 Spotify",
+    "expected": "🎵 SPOTIFY",
     "module": "spotify"
   },
   {
     "domain": "audio4-ak-spotify-com.akamaized.net",
-    "expected": "🎵 Spotify",
+    "expected": "🎵 SPOTIFY",
     "module": "spotify"
   },
   {
     "domain": "guzzoni.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "mask-api.icloud.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "api.push.apple.com",
-    "expected": "🍎 苹果推送",
+    "expected": "🍎 APPLE-PUSH",
     "module": "apple"
   },
   {
     "domain": "www.apple.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "x.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "www.youtube.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "github.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "unrelated.akamaized.net",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "foo.googleapis.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "example.invalid",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
@@ -186,32 +186,32 @@
   },
   {
     "ip": "149.154.160.4",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "91.108.4.1",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "91.108.60.1",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "ip": "5.28.192.10",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "ip": "109.239.140.10",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "ip": "2001:b28:f23d::1",
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
@@ -228,7 +228,7 @@
   },
   {
     "domain": "api.push.apple.com",
-    "expected": "🍎 苹果推送",
+    "expected": "🍎 APPLE-PUSH",
     "requires_upstream": true,
     "module": "apple"
   },
@@ -237,7 +237,7 @@
     "country": "AU",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "🛡️ WebRTC 隐私",
+    "expected": "REJECT",
     "module": "privacy-webrtc"
   },
   {
@@ -253,7 +253,7 @@
     "country": "AU",
     "protocol": "UDP",
     "dst_port": 5349,
-    "expected": "🛡️ WebRTC 隐私",
+    "expected": "REJECT",
     "module": "privacy-webrtc"
   },
   {
@@ -269,7 +269,7 @@
     "country": "AU",
     "protocol": "UDP",
     "dst_port": 19302,
-    "expected": "🛡️ WebRTC 隐私",
+    "expected": "REJECT",
     "module": "privacy-webrtc"
   },
   {
@@ -285,7 +285,7 @@
     "country": "AU",
     "protocol": "UDP",
     "dst_port": 19309,
-    "expected": "🛡️ WebRTC 隐私",
+    "expected": "REJECT",
     "module": "privacy-webrtc"
   },
   {
@@ -300,21 +300,21 @@
     "domain": "stun.whatsapp.net",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "voice.discord.media",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "api.openai.com",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "🤖 AI 服务",
+    "expected": "🤖 AI",
     "module": "ai-us"
   },
   {
@@ -328,72 +328,72 @@
     "domain": "threads.net",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "www.instagram.com",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "www.facebook.com",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "protocol": "UDP",
     "dst_port": 19301,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "protocol": "UDP",
     "dst_port": 19310,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "protocol": "UDP",
     "dst_port": 50000,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "protocol": "TCP",
     "dst_port": 3478,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "protocol": "TCP",
     "dst_port": 5349,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "example.invalid",
     "protocol": "TCP",
     "dst_port": 443,
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "ip": "2001:b28:f23d::1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "2606:4700:4700::1111",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "🛡️ WebRTC 隐私",
+    "expected": "REJECT",
     "module": "privacy-webrtc"
   },
   {
@@ -416,140 +416,140 @@
     "ip": "91.105.192.1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "91.108.20.1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "185.76.151.1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "2001:b28:f23c::1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "ip": "2a0a:f280::1",
     "protocol": "UDP",
     "dst_port": 3478,
-    "expected": "💬 海外通讯",
+    "expected": "💬 SOCIAL",
     "module": "social-hk"
   },
   {
     "domain": "gateway.icloud.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "apple-relay.akamaized.net",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "apple-relay.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "apple-relay.cloudflare.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "apple-relay.fastly-edge.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "cp4.cloudflare.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "cds.apple.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "www.icloud.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "seed.siri.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "seed-sequoia.siri.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "seed-swallow.siri.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "api-siri-prod.apple.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "mask-api.fe2.apple-dns.net",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "apple-carry-relay.cloudflare.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "probe.icloud.com",
-    "expected": "🧠 苹果智能",
+    "expected": "🧠 APPLE-AI",
     "module": "apple"
   },
   {
     "domain": "mask.icloud.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "mask-h2.icloud.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "sequoia.cdn-apple.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "test.icloud-content.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "test.apple-cloudkit.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
     "domain": "bag.itunes.apple.com",
-    "expected": "🍏 苹果服务",
+    "expected": "🍏 APPLE-SERVICE",
     "module": "apple"
   },
   {
@@ -589,297 +589,297 @@
   },
   {
     "domain": "accounts.google.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "oauth2.googleapis.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "mail.google.com",
-    "expected": "🚀 节点选择",
+    "expected": "🚀 PROXY",
     "module": "global-fallback"
   },
   {
     "domain": "amazon.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.ca",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.com.mx",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.co.uk",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.de",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.fr",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.it",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.es",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.nl",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.se",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.pl",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.com.be",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.ie",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.com.tr",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.co.jp",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.sg",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.in",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.com.au",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.ae",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.sa",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.eg",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.co.za",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "amazon.com.br",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "media-amazon.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ssl-images-amazon.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.ca",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.co.uk",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.de",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.fr",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.it",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.es",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.at",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.be",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.ch",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.ie",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.nl",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.pl",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.com.au",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.com.hk",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.com.sg",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.co.jp",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.com.my",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebay.ph",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebayimg.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "ebaystatic.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nike.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nike.com.hk",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nike.com.br",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nikestore.com.au",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nikecdn.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "nikecloud.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "static-nike.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "swoo.sh",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "swoosh.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "gymshark.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
@@ -929,32 +929,32 @@
   },
   {
     "domain": "api.amazon.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "m.media-amazon.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "signin.ebay.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "api.ebay.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "uk.gymshark.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   },
   {
     "domain": "www.nike.com",
-    "expected": "🛍️ 海外购物",
+    "expected": "🛍️ SHOPPING",
     "module": "shopping"
   }
 ]

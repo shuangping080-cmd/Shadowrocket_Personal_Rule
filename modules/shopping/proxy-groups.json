@@ -3,16 +3,15 @@
   "groups": [
     {
       "id": "shopping",
-      "name": "🛍️ 海外购物",
+      "name": "🛍️ SHOPPING",
       "type": "select",
       "proxies": [
         "DIRECT",
-        "🇭🇰 香港 · 稳定",
-        "🇺🇸 美国 · 稳定",
-        "🇸🇬 新加坡 · 稳定",
-        "🇯🇵 日本节点",
-        "🇬🇧 英国节点",
-        "🚀 节点选择"
+        "🇭🇰 HK-MANUAL",
+        "🇺🇸 US-MANUAL",
+        "🇸🇬 SG-MANUAL",
+        "🇯🇵 JP-AUTO",
+        "🚀 PROXY"
       ],
       "options": [
         {
