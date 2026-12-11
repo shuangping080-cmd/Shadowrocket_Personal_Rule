@@ -24,23 +24,28 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 
 ## 🌐 分流策略
 
-| 服务 | 默认出口 |
-| --- | --- |
-| 🏠 国内服务 | DIRECT |
-| 🤖 ChatGPT / Claude / Gemini | 🇺🇸 美国 |
-| 💬 Telegram / WhatsApp / Discord | 🇭🇰 香港 |
-| 🏦 ZA Bank / HSBC | DIRECT |
-| 💰 PayPal CN | DIRECT |
-| 💳 Wise / Binance / TradingView | 🇸🇬 SG-MANUAL |
-| 🛍️ Amazon / eBay / Nike / Gymshark | DIRECT · 可手动选择地区 |
-| 🎵 Spotify | DIRECT |
-| 🧠 Apple Intelligence / Siri AI | 🇺🇸 美国 |
-| 🍏 Apple 普通服务 | DIRECT |
-| 🍎 Apple 推送 | PROXY |
-| 🎬 YouTube / Netflix / X 等 | PROXY |
-| 🛡️ WebRTC 隐私 | REJECT（指定 STUN UDP 端口） |
+| 服务 | 策略组 | 默认出口 |
+| --- | --- | --- |
+| 国内服务 / PayPal | — | DIRECT |
+| ChatGPT / Claude / Gemini | AI | US-AUTO |
+| Telegram / WhatsApp / Instagram | SOCIAL | HK-AUTO |
+| ZA Bank / HSBC | HK-FINANCE | DIRECT |
+| Wise / Binance / TradingView | GLOBAL-FINANCE | SG-MANUAL |
+| Amazon / eBay / Nike / Gymshark | SHOPPING | DIRECT |
+| Spotify | SPOTIFY | DIRECT |
+| Apple Intelligence / Siri AI | APPLE-AI | US-AUTO |
+| Apple 普通服务 | APPLE-SERVICE | DIRECT |
+| Apple 推送 | APPLE-PUSH | PROXY |
+| 其他海外服务 | PROXY | GLOBAL-AUTO |
 
-19 个策略组：PROXY → 全球自动/手动 → 业务 → HK / US / SG / JP。其他地区在 GLOBAL-MANUAL 中选择。购物及 Apple 专项保留，WebRTC 指定端口固定 REJECT，不再单列策略组。升级后请重新确认手动策略，尤其是金融稳定节点（手动组初始 REJECT）；地区名称不代表真实出口。为保持固定节点，请关闭客户端全局的低延迟自动切换选项。旧自定义模块如引用 TW / KR / DE / UK / NL / OTHER，请改用 GLOBAL-AUTO 或 GLOBAL-MANUAL。Apple 功能须满足官方服务资格。
+**节点选择（共 19 个策略组）**
+
+- GLOBAL-AUTO / GLOBAL-MANUAL：全部地区节点自动测速 / 手动选择。
+- HK / US / SG：支持自动测速和手动固定节点；JP：自动测速。
+- 其他地区通过全球组选择；订阅提示节点不参与个人组测速。
+- WebRTC 指定 STUN UDP 端口默认 REJECT，保留国内及业务例外。
+
+升级后重新选择手动节点（初始 REJECT）；金融固定节点请关闭客户端全局低延迟自动切换选项。旧自定义模块中的 TW / KR / DE / UK / NL / OTHER 请改用全球组。地区名称不保证真实出口，Apple 功能须满足官方服务资格。
 
 ## 🧩 自定义拓展
 
