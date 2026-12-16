@@ -2,6 +2,62 @@
   "schema_version": 1,
   "sections": [
     {
+      "id": "privacy-known",
+      "label": "Privacy-Known",
+      "rules": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "browserleaks.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dnsleaktest.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ipleak.net",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun.l.google.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun1.l.google.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun2.l.google.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun3.l.google.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun4.l.google.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stun.cloudflare.com",
+          "policy": "🚀 PROXY"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "turn.cloudflare.com",
+          "policy": "🚀 PROXY"
+        }
+      ]
+    },
+    {
       "id": "privacy-exception",
       "label": "Privacy-Exception",
       "rules": [

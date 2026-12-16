@@ -956,5 +956,164 @@
     "domain": "www.nike.com",
     "expected": "🛍️ SHOPPING",
     "module": "shopping"
+  },
+  {
+    "domain": "browserleaks.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "browserleaks.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "dnsleaktest.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "dnsleaktest.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "ipleak.net",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "ipleak.net",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun.l.google.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun1.l.google.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun1.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun2.l.google.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun2.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun3.l.google.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun3.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun4.l.google.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun4.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun.cloudflare.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun.cloudflare.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "turn.cloudflare.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "turn.cloudflare.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "www.browserleaks.com",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "www.browserleaks.com",
+    "protocol": "UDP",
+    "dst_port": 3478,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "stun.l.google.com",
+    "protocol": "UDP",
+    "dst_port": 19302,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
+  },
+  {
+    "domain": "turn.cloudflare.com",
+    "protocol": "UDP",
+    "dst_port": 5349,
+    "country": "CN",
+    "expected": "🚀 PROXY",
+    "module": "privacy-webrtc"
   }
 ]

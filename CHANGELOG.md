@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.1 — 2026-12-17
+
+- 删除 GLOBAL-AUTO 与 GLOBAL-MANUAL，19 → 17 个策略组；PROXY 默认跟随首页节点。
+- 新增 10 条已知隐私域名规则，优先于国内与业务规则；保留未知 STUN 端口保护、国内兼容例外和原生 UDP REJECT。
+- General / DNS / Apple 与其他业务模块不变；旧全球别名请改用 PROXY。
+- 实机 WebRTC、语音及 DNS 验收待完成。
+
 ## v1.3.0 — 2026-12-11
 
 - 24 → 19 个策略组：全球自动与手动、HK / US / SG / JP，统一命名和排序。

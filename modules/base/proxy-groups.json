@@ -6,18 +6,16 @@
       "name": "🚀 PROXY",
       "type": "select",
       "proxies": [
-        "🌐 GLOBAL-AUTO",
-        "🌐 GLOBAL-MANUAL",
+        "PROXY",
         "🇭🇰 HK-AUTO",
         "🇺🇸 US-AUTO",
         "🇸🇬 SG-AUTO",
-        "🇯🇵 JP-AUTO",
-        "PROXY"
+        "🇯🇵 JP-AUTO"
       ],
       "options": [
         {
           "key": "policy-select-name",
-          "value": "🌐 GLOBAL-AUTO"
+          "value": "PROXY"
         }
       ]
     },
@@ -172,48 +170,6 @@
         {
           "key": "policy-regex-filter",
           "region": "US"
-        }
-      ]
-    },
-    {
-      "id": "global-auto",
-      "name": "🌐 GLOBAL-AUTO",
-      "type": "url-test",
-      "proxies": [],
-      "options": [
-        {
-          "key": "url",
-          "value": "http://www.gstatic.com/generate_204"
-        },
-        {
-          "key": "interval",
-          "value": "600"
-        },
-        {
-          "key": "tolerance",
-          "value": "0"
-        },
-        {
-          "key": "timeout",
-          "value": "5"
-        },
-        {
-          "key": "policy-regex-filter",
-          "region": "GLOBAL"
-        }
-      ]
-    },
-    {
-      "id": "global-manual",
-      "name": "🌐 GLOBAL-MANUAL",
-      "type": "select",
-      "proxies": [
-        "REJECT"
-      ],
-      "options": [
-        {
-          "key": "policy-regex-filter",
-          "region": "GLOBAL"
         }
       ]
     }

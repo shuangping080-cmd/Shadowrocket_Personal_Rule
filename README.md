@@ -12,7 +12,7 @@
 
 ## 🚀 快速使用
 
-**v1.3.0** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
+**v1.3.1** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
 
 ```text
 https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf
@@ -36,16 +36,20 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | Apple Intelligence / Siri AI | APPLE-AI | US-AUTO |
 | Apple 普通服务 | APPLE-SERVICE | DIRECT |
 | Apple 推送 | APPLE-PUSH | PROXY |
-| 其他海外服务 | PROXY | GLOBAL-AUTO |
+| 其他海外服务 | PROXY | 首页节点 |
 
-**节点选择（共 19 个策略组）**
+**节点选择（共 17 个策略组）**
 
-- GLOBAL-AUTO / GLOBAL-MANUAL：全部地区节点自动测速 / 手动选择。
+- PROXY 默认跟随首页节点，可切换 HK / US / SG / JP 自动测速。
 - HK / US / SG：支持自动测速和手动固定节点；JP：自动测速。
-- 其他地区通过全球组选择；订阅提示节点不参与个人组测速。
-- WebRTC 指定 STUN UDP 端口默认 REJECT，保留国内及业务例外。
+- 其他地区直接在首页选节点；地区自动组过滤订阅提示节点。
+- 已知 STUN/TURN 与隐私检测域名优先代理；未知 STUN 常见 UDP 端口拒绝，保留国内及业务例外。
 
-升级后重新选择手动节点（初始 REJECT）；金融固定节点请关闭客户端全局低延迟自动切换选项。旧自定义模块中的 TW / KR / DE / UK / NL / OTHER 请改用全球组。地区名称不保证真实出口，Apple 功能须满足官方服务资格。
+升级后重新选择手动节点（初始 REJECT）；金融固定节点请关闭客户端全局低延迟自动切换选项。旧自定义模块中的 GLOBAL-AUTO / GLOBAL-MANUAL / TW / KR / DE / UK / NL / OTHER 请改用 PROXY。地区名称不保证真实出口，Apple 功能须满足官方服务资格。
+
+### 🔒 隐私保护
+
+代理不支持 UDP 时使用 Shadowrocket 原生 REJECT；已知隐私域名不依赖端口判断。未知 STUN 常见端口仍限制，保留国内兼容例外及 AI、通讯业务策略。DNS、IPv6 与 QUIC 设置不变；不伪造 STUN 响应。非接管流量、未知国内 ICE 端点等仍可能直连；需实机验证 WebRTC、DNS 与音视频功能。
 
 ## 🧩 自定义拓展
 

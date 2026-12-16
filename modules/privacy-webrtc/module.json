@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "privacy-webrtc",
   "name": "WebRTC privacy",
-  "description": "STUN/WebRTC UDP 端口控制及国内兼容例外",
+  "description": "已知 STUN/TURN 与隐私检测域名代理、未知 UDP 端口控制及国内兼容例外",
   "enabled_by_default": true,
   "dependencies": [
     "base"

@@ -32,8 +32,6 @@
   ],
   "proxy_group_order": [
     "main",
-    "global-auto",
-    "global-manual",
     "ai-us",
     "social-hk",
     "finance-hk",
@@ -53,6 +51,7 @@
   ],
   "rule_order": [
     "lan",
+    "privacy-known",
     "china-override",
     "overseas-override",
     "china-static",
