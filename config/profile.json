@@ -42,11 +42,8 @@
     "apple-services",
     "apple-push",
     "hk-auto",
-    "hk-stable",
     "us-auto",
-    "us-stable",
     "sg-auto",
-    "sg-stable",
     "jp-auto"
   ],
   "rule_order": [

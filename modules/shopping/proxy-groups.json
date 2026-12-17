@@ -7,9 +7,9 @@
       "type": "select",
       "proxies": [
         "DIRECT",
-        "🇭🇰 HK-MANUAL",
-        "🇺🇸 US-MANUAL",
-        "🇸🇬 SG-MANUAL",
+        "🇭🇰 HK-AUTO",
+        "🇺🇸 US-AUTO",
+        "🇸🇬 SG-AUTO",
         "🇯🇵 JP-AUTO",
         "🚀 PROXY"
       ],

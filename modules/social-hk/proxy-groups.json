@@ -6,8 +6,7 @@
       "name": "💬 SOCIAL",
       "type": "select",
       "proxies": [
-        "🇭🇰 HK-AUTO",
-        "🇭🇰 HK-MANUAL"
+        "🇭🇰 HK-AUTO"
       ],
       "options": [
         {

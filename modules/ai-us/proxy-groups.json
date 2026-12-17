@@ -6,8 +6,7 @@
       "name": "🤖 AI",
       "type": "select",
       "proxies": [
-        "🇺🇸 US-AUTO",
-        "🇺🇸 US-MANUAL"
+        "🇺🇸 US-AUTO"
       ],
       "options": [
         {

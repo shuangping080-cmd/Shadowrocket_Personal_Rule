@@ -12,7 +12,7 @@
 
 ## 🚀 快速使用
 
-**v1.3.1** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
+**v1.3.2** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
 
 ```text
 https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | ChatGPT / Claude / Gemini | AI | US-AUTO |
 | Telegram / WhatsApp / Instagram | SOCIAL | HK-AUTO |
 | ZA Bank / HSBC | HK-FINANCE | DIRECT |
-| Wise / Binance / TradingView | GLOBAL-FINANCE | SG-MANUAL |
+| Wise / Binance / TradingView | GLOBAL-FINANCE | SG-AUTO |
 | Amazon / eBay / Nike / Gymshark | SHOPPING | DIRECT |
 | Spotify | SPOTIFY | DIRECT |
 | Apple Intelligence / Siri AI | APPLE-AI | US-AUTO |
@@ -38,14 +38,14 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 | Apple 推送 | APPLE-PUSH | PROXY |
 | 其他海外服务 | PROXY | 首页节点 |
 
-**节点选择（共 17 个策略组）**
+**节点选择（共 14 个策略组）**
 
 - PROXY 默认跟随首页节点，可切换 HK / US / SG / JP 自动测速。
-- HK / US / SG：支持自动测速和手动固定节点；JP：自动测速。
+- HK / US / SG / JP 地区节点组统一采用 URL-Test，不再提供独立手动节点组。
 - 其他地区直接在首页选节点；地区自动组过滤订阅提示节点。
 - 已知 STUN/TURN 与隐私检测域名优先代理；未知 STUN 常见 UDP 端口拒绝，保留国内及业务例外。
 
-升级后重新选择手动节点（初始 REJECT）；金融固定节点请关闭客户端全局低延迟自动切换选项。旧自定义模块中的 GLOBAL-AUTO / GLOBAL-MANUAL / TW / KR / DE / UK / NL / OTHER 请改用 PROXY。地区名称不保证真实出口，Apple 功能须满足官方服务资格。
+业务组保留出口选择，首页仍可手动选择节点。国际金融默认 SG-AUTO，香港金融默认 DIRECT（可选 HK-AUTO）；自动测速可能切换公网 IP，金融业务如需稳定出口请另行选择固定节点方案。旧自定义模块中的 HK/US/SG-MANUAL 或 STABLE 别名请改为 HK/US/SG；旧 GLOBAL-AUTO / GLOBAL-MANUAL / TW / KR / DE / UK / NL / OTHER 请改用 PROXY。地区名称不保证真实出口，Apple 功能须满足官方服务资格。
 
 ### 🔒 隐私保护
 

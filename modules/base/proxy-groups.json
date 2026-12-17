@@ -130,48 +130,6 @@
           "region": "SG"
         }
       ]
-    },
-    {
-      "id": "hk-stable",
-      "name": "🇭🇰 HK-MANUAL",
-      "type": "select",
-      "proxies": [
-        "REJECT"
-      ],
-      "options": [
-        {
-          "key": "policy-regex-filter",
-          "region": "HK"
-        }
-      ]
-    },
-    {
-      "id": "sg-stable",
-      "name": "🇸🇬 SG-MANUAL",
-      "type": "select",
-      "proxies": [
-        "REJECT"
-      ],
-      "options": [
-        {
-          "key": "policy-regex-filter",
-          "region": "SG"
-        }
-      ]
-    },
-    {
-      "id": "us-stable",
-      "name": "🇺🇸 US-MANUAL",
-      "type": "select",
-      "proxies": [
-        "REJECT"
-      ],
-      "options": [
-        {
-          "key": "policy-regex-filter",
-          "region": "US"
-        }
-      ]
     }
   ]
 }

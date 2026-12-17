@@ -6,13 +6,13 @@
       "name": "💳 GLOBAL-FINANCE",
       "type": "select",
       "proxies": [
-        "🇸🇬 SG-MANUAL",
+        "🇸🇬 SG-AUTO",
         "DIRECT"
       ],
       "options": [
         {
           "key": "policy-select-name",
-          "value": "🇸🇬 SG-MANUAL"
+          "value": "🇸🇬 SG-AUTO"
         }
       ]
     }

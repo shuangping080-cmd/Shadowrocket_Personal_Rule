@@ -7,7 +7,7 @@
       "type": "select",
       "proxies": [
         "DIRECT",
-        "🇭🇰 HK-MANUAL"
+        "🇭🇰 HK-AUTO"
       ],
       "options": [
         {

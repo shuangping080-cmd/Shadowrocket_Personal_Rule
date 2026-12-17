@@ -5,11 +5,5 @@
   "HK": "hk-auto",
   "JP": "jp-auto",
   "US": "us-auto",
-  "SG": "sg-auto",
-  "HK-STABLE": "hk-stable",
-  "SG-STABLE": "sg-stable",
-  "US-STABLE": "us-stable",
-  "HK-MANUAL": "hk-stable",
-  "SG-MANUAL": "sg-stable",
-  "US-MANUAL": "us-stable"
+  "SG": "sg-auto"
 }

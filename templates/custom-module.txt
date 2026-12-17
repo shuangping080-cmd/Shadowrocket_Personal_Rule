@@ -9,12 +9,11 @@ description = Netflix streaming
 enabled = true
 
 [Proxy Group]
-# type: select（当前仅支持手动选择）
+# type: select（选择业务出口，地区节点自动测速）
 type = select
 # 可选策略：PROXY,DIRECT,REJECT
-# 地区：HK,JP,US,SG
+# 地区自动测速：HK,JP,US,SG
 # 其他地区：通过 PROXY 使用首页节点
-# 手动节点：HK-MANUAL,SG-MANUAL,US-MANUAL（兼容旧 STABLE 别名）
 policies = US,HK,JP,SG,PROXY,DIRECT,REJECT
 # default 必须在 policies 中
 default = US
