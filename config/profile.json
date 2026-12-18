@@ -68,10 +68,10 @@
     "privacy-webrtc",
     "china-remote",
     "global",
-    "geoip-cn",
     "apple-push",
     "apple-rules",
     "apple-domains",
+    "geoip-cn",
     "final"
   ],
   "remote_sources": {
