@@ -31,11 +31,11 @@
         },
         {
           "key": "interval",
-          "value": "600"
+          "value": "1800"
         },
         {
           "key": "tolerance",
-          "value": "0"
+          "value": "100"
         },
         {
           "key": "timeout",
@@ -59,11 +59,11 @@
         },
         {
           "key": "interval",
-          "value": "600"
+          "value": "1800"
         },
         {
           "key": "tolerance",
-          "value": "0"
+          "value": "100"
         },
         {
           "key": "timeout",
@@ -87,11 +87,11 @@
         },
         {
           "key": "interval",
-          "value": "600"
+          "value": "1800"
         },
         {
           "key": "tolerance",
-          "value": "0"
+          "value": "100"
         },
         {
           "key": "timeout",
@@ -115,11 +115,11 @@
         },
         {
           "key": "interval",
-          "value": "600"
+          "value": "1800"
         },
         {
           "key": "tolerance",
-          "value": "0"
+          "value": "100"
         },
         {
           "key": "timeout",
