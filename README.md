@@ -12,10 +12,10 @@
 
 ## 🚀 快速使用
 
-**v1.3.2** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf)
+**v1.4.0 beta（测试分支）** · [下载 Shadowrocket.conf](https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/upgrade/v1.4.0-dns-performance/dist/Shadowrocket.conf)
 
 ```text
-https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/main/dist/Shadowrocket.conf
+https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/upgrade/v1.4.0-dns-performance/dist/Shadowrocket.conf
 ```
 
 1. 添加自己的代理节点或订阅。
@@ -50,6 +50,10 @@ https://raw.githubusercontent.com/shuangping080-cmd/Shadowrocket_Personal_Rule/m
 ### 🔒 隐私保护
 
 代理不支持 UDP 时使用 Shadowrocket 原生 REJECT；已知隐私域名不依赖端口判断。未知 STUN 常见端口仍限制，保留国内兼容例外及 AI、通讯业务策略。DNS、IPv6 与 QUIC 设置不变；不伪造 STUN 响应。非接管流量、未知国内 ICE 端点等仍可能直连；需实机验证 WebRTC、DNS 与音视频功能。
+
+## DNS 性能测试
+
+四个地区自动组采用 1800 秒检测周期、100 ms 容忍值。默认 DNS、IPv6、QUIC 和隐私保护保持不变。参见 [DNS 对照测试](DNS-PERFORMANCE.md)。正式版仍在 main。
 
 ## 🧩 自定义拓展
 
